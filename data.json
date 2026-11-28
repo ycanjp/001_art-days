@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-28",
- "notice": "本日11/28、円山応挙展（江戸東京博物館）・ブーダン展（群馬県立近代美術館）・松本陽子展（葉山）が開幕。TOKYO ATLASの盛圭太ワークショップ（12/6）は12/5 17:00締切。国立映画アーカイブは11/29まで休室。",
+ "updatedAt": "2026-11-29",
+ "notice": "本日11/29で堀浩哉展（埼玉県立近代美術館）が閉幕、ggg「日本のアートディレクション展」は11/30まで。資生堂ギャラリーのトーク（12/18）と千葉県立美術館のゾーマトロープ教室（12/26）は12/1正午に申込開始。ICC「わたしの身体はだれのもの？」は12/5開幕。",
  "picks": [
   {
-   "id": "okyo",
-   "why": "本日11/28開幕。リニューアルした江戸東京博物館で、眼鏡絵から大乗寺障壁画の空間再現まで応挙を120点超で見る。"
+   "id": "hori",
+   "why": "本日11/29が最終日。埼玉県立近代美術館のコレクションで堀浩哉の60年代からの実践をたどる特集。"
   },
   {
-   "id": "atlas",
-   "why": "観覧無料の臨海エリア国際展は12/20まで。12/5・6にトークや申込不要の関連企画が集中する。"
+   "id": "ggg-417",
+   "why": "入場無料、明日11/30まで。この1年の日本の広告・ブックデザインの最前線を銀座で一望できる。"
   },
   {
-   "id": "hakone-takahashi",
-   "why": "本日開幕。光のアーティスト髙橋匡太が箱根・彫刻の森の冬の夜を染めるプロジェクト。"
+   "id": "shiseido-tamayama",
+   "why": "小村雪岱と玉山拓郎を時代を越えて並べる無料展。12/18の書籍刊行トークは12/1正午からPeatixで先着30名。"
   }
  ],
  "exhibitions": [
@@ -980,8 +980,8 @@
   },
   {
    "official": false,
-   "price": null,
-   "booking": null,
+   "price": "平日一般2,800円（土日祝3,000円）。「森万里子：燦燦」と共通券",
+   "booking": "日時指定予約制（空きがあれば当日入館可）",
    "url": "https://prtimes.jp/main/html/rd/p/000000001.000183886.html",
    "id": "katayama",
    "t": "森アートアワード2026 グランプリ受賞記念展：片山真理",
@@ -998,7 +998,7 @@
     139.72926
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-18"
+   "eventsCheckedAt": "2026-11-29"
   },
   {
    "official": true,
@@ -1194,8 +1194,33 @@
     35.66754,
     139.74691
    ],
-   "eventsCheckedAt": "2026-11-17",
-   "events": []
+   "eventsCheckedAt": "2026-11-29",
+   "events": [
+    {
+     "d": "2026-11-15",
+     "time": null,
+     "kind": "トーク",
+     "title": "スペシャルイベント「彼方のトーク 交信を語る」",
+     "who": null,
+     "place": "TOKYO NODE",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.tokyonode.jp/sp/yoshirotten/events/"
+    },
+    {
+     "d": "2026-11-23",
+     "time": null,
+     "kind": "演奏会",
+     "title": "スペシャルイベント「エイ・エス・エフ 演奏と交信」",
+     "who": "エイ・エス・エフ",
+     "place": "TOKYO NODE",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.tokyonode.jp/sp/yoshirotten/events/"
+    }
+   ]
   },
   {
    "official": true,
@@ -1313,7 +1338,7 @@
   {
    "official": false,
    "price": "大人 平日11,900円／土日祝12,500円（報道による）",
-   "booking": null,
+   "booking": "完全日時指定・事前予約制",
    "url": "https://www.tokyoartbeat.com/articles/-/yoichi-ochiai-null2n-news-202610",
    "id": "null2n",
    "t": "落合陽一 null²ⁿ（ヌルヌルネクサス）",
@@ -1329,12 +1354,14 @@
    "geo": [
     35.4546,
     139.63145
-   ]
+   ],
+   "eventsCheckedAt": "2026-11-29",
+   "events": []
   },
   {
    "official": true,
    "price": "一般1,200円／大学生1,000円／65歳以上・高校生以下無料",
-   "booking": null,
+   "booking": "来場予約制（希望日の7日前11時から販売）",
    "url": "https://www.ntt-east.co.jp/art/hokusai-freer/",
    "id": "icc-winter",
    "t": "Digital×北斎 with チャールズ・ラング・フリーア 寄贈コレクション",
@@ -1351,7 +1378,27 @@
     139.68689
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-18"
+   "eventsCheckedAt": "2026-11-29"
+  },
+  {
+   "id": "icc-whose-body",
+   "t": "わたしの身体はだれのもの？",
+   "v": "NTTインターコミュニケーション・センター［ICC］",
+   "city": "新宿区",
+   "pref": "東京",
+   "s": "2026-12-05",
+   "e": "2027-03-07",
+   "g": "tec",
+   "one": "細胞培養・ケア・身体とテクノロジーから身体の境界を問い直す5作家の企画展。",
+   "url": "https://www.ntticc.or.jp/ja/",
+   "official": true,
+   "price": "一般800円／大学生600円／65歳以上・高校生以下無料",
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    35.68289,
+    139.68689
+   ]
   },
   {
    "official": false,
@@ -1561,22 +1608,6 @@
    ]
   },
   {
-   "id": "kenpou-2026",
-   "t": "日本国憲法展2026",
-   "v": "無人島プロダクション ほか（2会場）",
-   "city": "江東区",
-   "pref": "東京",
-   "s": null,
-   "e": "2026-11-29",
-   "g": "con",
-   "one": "「シェルター」と「スウェットショップ」から社会の構造を問う企画展",
-   "url": "https://www.tac-kenpou-art.jp/",
-   "official": true,
-   "price": "無料",
-   "booking": null,
-   "scale": "gallery"
-  },
-  {
    "id": "shiseido-tamayama",
    "t": "今はいつのことか―小村雪岱と玉山拓郎",
    "v": "資生堂ギャラリー",
@@ -1595,8 +1626,22 @@
     35.66858,
     139.7619
    ],
-   "events": [],
-   "eventsCheckedAt": "2026-11-18"
+   "events": [
+    {
+     "d": "2026-12-18",
+     "time": "19:00–20:30",
+     "kind": "トーク",
+     "title": "書籍刊行トークイベント",
+     "who": "玉山拓郎、金秋雨、林頌介、大町晃平（モデレーター：井上岳）",
+     "place": "資生堂ギャラリー",
+     "booking": "Peatixで事前申込（12/1 12:00受付開始・先着30名）",
+     "apply": "required",
+     "opens": "2026-12-01",
+     "price": "無料",
+     "url": "https://gallery.shiseido.com/jp/exhibition/event/"
+    }
+   ],
+   "eventsCheckedAt": "2026-11-29"
   },
   {
    "id": "what-utau",
@@ -2479,7 +2524,7 @@
     35.24428,
     139.05208
    ],
-   "eventsCheckedAt": "2026-11-17",
+   "eventsCheckedAt": "2026-11-29",
    "events": []
   },
   {
@@ -4272,7 +4317,7 @@
    "url": "https://montakanawa.jp/programs/plastikman",
    "price": "無料",
    "booking": null,
-   "eventsCheckedAt": "2026-11-17",
+   "eventsCheckedAt": "2026-11-29",
    "events": [
     {
      "d": "2026-11-23",
@@ -5146,6 +5191,26 @@
   {
    "name": "茨城県陶芸美術館 THE HEADLINERS 関連イベント",
    "url": "https://www.tougei.museum.ibk.ed.jp/viewer/info.html?id=603"
+  },
+  {
+   "name": "資生堂ギャラリー イベント",
+   "url": "https://gallery.shiseido.com/jp/exhibition/event/"
+  },
+  {
+   "name": "ICC 公式",
+   "url": "https://www.ntticc.or.jp/ja/"
+  },
+  {
+   "name": "Tokyo Art Beat（わたしの身体はだれのもの？）",
+   "url": "https://www.tokyoartbeat.com/events/-/Who-Decides-What-This-Body-Is/08-BF3-F48/2026-12-05"
+  },
+  {
+   "name": "null²ⁿ 公式",
+   "url": "https://null2.nexus/"
+  },
+  {
+   "name": "TOKYO NODE ヨシロットン展 EVENTS",
+   "url": "https://www.tokyonode.jp/sp/yoshirotten/events/"
   }
  ]
 }

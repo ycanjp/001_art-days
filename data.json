@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-29",
- "notice": "本日11/29で堀浩哉展（埼玉県立近代美術館）が閉幕、ggg「日本のアートディレクション展」は11/30まで。資生堂ギャラリーのトーク（12/18）と千葉県立美術館のゾーマトロープ教室（12/26）は12/1正午に申込開始。ICC「わたしの身体はだれのもの？」は12/5開幕。",
+ "updatedAt": "2026-11-30",
+ "notice": "本日11/30でggg「日本のアートディレクション展」とPARK GALLERY「naruhiko」展が閉幕。資生堂ギャラリーのトーク（12/18）と千葉県立美術館のゾーマトロープ教室（12/26）は12/1正午に申込開始。横須賀美術館のコサージュ教室（12/5）は締切が12/4 17:00に延長。ICC「わたしの身体はだれのもの？」は12/5開幕。",
  "picks": [
   {
-   "id": "hori",
-   "why": "本日11/29が最終日。埼玉県立近代美術館のコレクションで堀浩哉の60年代からの実践をたどる特集。"
+   "id": "ggg-417",
+   "why": "入場無料、本日11/30が最終日。この1年の日本の広告・ブックデザインの最前線を銀座で一望できる。"
   },
   {
-   "id": "ggg-417",
-   "why": "入場無料、明日11/30まで。この1年の日本の広告・ブックデザインの最前線を銀座で一望できる。"
+   "id": "icc-whose-body",
+   "why": "12/5開幕。細胞培養・ケア・テクノロジーから身体の境界を問い直すICCの企画展。65歳以上・高校生以下は無料。"
   },
   {
    "id": "shiseido-tamayama",
-   "why": "小村雪岱と玉山拓郎を時代を越えて並べる無料展。12/18の書籍刊行トークは12/1正午からPeatixで先着30名。"
+   "why": "小村雪岱と玉山拓郎を並べる無料展。12/18の書籍刊行トークは12/1正午からPeatixで先着30名。"
   }
  ],
  "exhibitions": [
@@ -95,7 +95,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-11-30",
    "scale": "museum",
    "geo": [
     35.71555,
@@ -143,7 +143,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-21",
+   "eventsCheckedAt": "2026-11-30",
    "geo": [
     35.66534,
     139.72644
@@ -322,7 +322,7 @@
    "price": "観覧無料（一部有料プログラムあり）",
    "booking": null,
    "scale": "space",
-   "eventsCheckedAt": "2026-11-28",
+   "eventsCheckedAt": "2026-11-30",
    "events": [
     {
      "d": "2026-12-05",
@@ -493,53 +493,6 @@
      "apply": "none",
      "price": "要本展チケット",
      "url": "https://topmuseum.jp/exhibition/5421/"
-    }
-   ]
-  },
-  {
-   "id": "hori",
-   "t": "MOMASコレクション 特集 堀浩哉：ゼロからの実践",
-   "v": "埼玉県立近代美術館",
-   "city": "さいたま市",
-   "pref": "埼玉",
-   "s": "2026-09-05",
-   "e": "2026-11-29",
-   "g": "con",
-   "one": "美術家・堀浩哉の実践をコレクションで辿る。",
-   "url": "https://pref.spec.ed.jp/momas/2026momas02",
-   "official": true,
-   "price": "一般200円",
-   "booking": null,
-   "scale": "museum",
-   "geo": [
-    35.8696,
-    139.64302
-   ],
-   "eventsCheckedAt": "2026-11-16",
-   "events": [
-    {
-     "d": "2026-09-27",
-     "time": "15:00–15:30",
-     "kind": "ギャラリートーク",
-     "title": "コレクション・トーク《鑑賞を拒否する》",
-     "who": "平野到（学芸員）",
-     "place": "1階展示室",
-     "booking": null,
-     "apply": null,
-     "price": "MOMASコレクション観覧料",
-     "url": "https://pref.spec.ed.jp/momas/2026momas02"
-    },
-    {
-     "d": "2026-10-25",
-     "time": "15:00–16:30",
-     "kind": "トーク",
-     "title": "アーティスト・トーク",
-     "who": "堀浩哉（聞き手：平野到）",
-     "place": "2階講堂",
-     "booking": "当日先着順（定員80人）",
-     "apply": "none",
-     "price": "無料",
-     "url": "https://pref.spec.ed.jp/momas/2026momas02"
     }
    ]
   },
@@ -727,7 +680,7 @@
     35.60122,
     140.10115
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-11-30",
    "events": [
     {
      "time": "13:00–",
@@ -757,8 +710,8 @@
      "time": "13:00–",
      "who": "さかざきちはる（聞き手：学芸員）",
      "place": "講堂",
-     "booking": "事前申込・抽選（本日11/27締切）",
-     "apply": "required",
+     "booking": "受付終了（11/27締切・抽選）",
+     "apply": "closed",
      "price": "無料（チーバくんSTOREで書籍等購入者対象）",
      "d": "2026-12-12",
      "kind": "トーク",
@@ -858,7 +811,7 @@
      "deadline": "2026-12-20"
     }
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-11-30",
    "geo": [
     35.66043,
     139.72926
@@ -975,7 +928,7 @@
     35.25105,
     139.15342
    ],
-   "eventsCheckedAt": "2026-11-16",
+   "eventsCheckedAt": "2026-11-30",
    "events": []
   },
   {
@@ -1392,13 +1345,15 @@
    "one": "細胞培養・ケア・身体とテクノロジーから身体の境界を問い直す5作家の企画展。",
    "url": "https://www.ntticc.or.jp/ja/",
    "official": true,
-   "price": "一般800円／大学生600円／65歳以上・高校生以下無料",
-   "booking": null,
+   "price": "一般800円、大学生600円（65歳以上・高校生以下無料）",
+   "booking": "事前予約者優先",
    "scale": "museum",
    "geo": [
     35.68289,
     139.68689
-   ]
+   ],
+   "events": [],
+   "eventsCheckedAt": "2026-11-30"
   },
   {
    "official": false,
@@ -2381,7 +2336,7 @@
     35.32751,
     139.55575
    ],
-   "eventsCheckedAt": "2026-11-20",
+   "eventsCheckedAt": "2026-11-30",
    "events": [
     {
      "d": "2026-10-17",
@@ -2424,7 +2379,7 @@
    "g": "jpn",
    "one": "代表作や初出品を含む約70点で三岸節子の画業をたどる。",
    "url": "https://yokosuka-moa.jp/archive/exhibition/2026/20261114-1008.html",
-   "eventsCheckedAt": "2026-11-18",
+   "eventsCheckedAt": "2026-11-30",
    "events": [
     {
      "d": "2026-11-14",
@@ -2481,11 +2436,11 @@
      "title": "節子のふるさとの布でつくるコサージュ",
      "who": null,
      "place": null,
-     "booking": "受付終了（締切済み）",
+     "booking": "事前申込制（締切延長・12/4 17:00まで先着）",
      "price": null,
      "url": "https://yokosuka-moa.jp/archive/exhibition/2026/20261114-1008.html",
-     "apply": "closed",
-     "deadline": "2026-11-18"
+     "apply": "required",
+     "deadline": "2026-12-04"
     },
     {
      "d": "2026-12-12",
@@ -2821,7 +2776,7 @@
     35.79769,
     139.50787
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-11-30",
    "events": [
     {
      "time": "14:00–15:30",
@@ -4212,7 +4167,7 @@
     139.77307
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-18"
+   "eventsCheckedAt": "2026-11-30"
   },
   {
    "id": "nezu-horu-urushi",
@@ -4233,7 +4188,7 @@
     35.6622429,
     139.7172555
    ],
-   "eventsCheckedAt": "2026-11-23",
+   "eventsCheckedAt": "2026-11-30",
    "events": [
     {
      "d": "2026-12-18",
@@ -4352,7 +4307,7 @@
    "url": "https://montakanawa.jp/programs/dialogue",
    "price": "WORK 01 一般15,400円／WORK 02 一般4,800円",
    "booking": "要チケット（一般発売11/21 12:00〜、e+ほか）",
-   "eventsCheckedAt": "2026-11-17",
+   "eventsCheckedAt": "2026-11-30",
    "events": [],
    "v": "MoN Takanawa: The Museum of Narratives",
    "city": "港区",
@@ -4397,7 +4352,7 @@
      "url": "https://www.momat.go.jp/events/20261107"
     }
    ],
-   "eventsCheckedAt": "2026-11-25"
+   "eventsCheckedAt": "2026-11-30"
   },
   {
    "id": "ota-shiranai",
@@ -4619,8 +4574,8 @@
      "title": "「箱の世界」で楽しむ アートワークショップ（親子向け）",
      "who": null,
      "place": "THE MOVEUM YOKOHAMA",
-     "booking": "事前申込制（asoview）",
-     "apply": "required",
+     "booking": "完売",
+     "apply": "closed",
      "price": null,
      "url": "https://global.toyota/info/themoveum/events/immersive-monet/"
     },
@@ -4667,8 +4622,8 @@
      "title": "「モネの色彩」で楽しむ アートワークショップ（中学生以上）",
      "who": null,
      "place": "THE MOVEUM YOKOHAMA",
-     "booking": "事前申込制（asoview）",
-     "apply": "required",
+     "booking": "完売",
+     "apply": "closed",
      "price": null,
      "url": "https://global.toyota/info/themoveum/events/immersive-monet/"
     },
@@ -4685,7 +4640,7 @@
      "url": "https://global.toyota/info/themoveum/events/immersive-monet/"
     }
    ],
-   "eventsCheckedAt": "2026-11-26"
+   "eventsCheckedAt": "2026-11-30"
   },
   {
    "id": "nfaj-mizoguchi",
@@ -4744,6 +4699,26 @@
      "price": "参加無料",
      "url": "https://www.nfaj.go.jp/exhibition/mizoguchi2026/"
     }
+   ]
+  },
+  {
+   "id": "animetokyo-maimai",
+   "t": "マイマイ新子と千年の魔法 原画展",
+   "v": "アニメ東京ステーション",
+   "city": "豊島区",
+   "pref": "東京",
+   "s": "2026-11-10",
+   "e": "2027-02-05",
+   "g": "pop",
+   "one": "片渕須直監督の劇場アニメの原画・資料を池袋の無料施設で紹介。",
+   "url": "https://www.tokyoartbeat.com/events/-/Maimai-Shinko-and-the-Thousand-Year-Magic-Original-Art-Exhibition/anime-tokyo-station/2026-11-10",
+   "official": false,
+   "price": "無料",
+   "booking": null,
+   "scale": "space",
+   "geo": [
+    35.7274407,
+    139.7129744
    ]
   }
  ],
@@ -5211,6 +5186,10 @@
   {
    "name": "TOKYO NODE ヨシロットン展 EVENTS",
    "url": "https://www.tokyonode.jp/sp/yoshirotten/events/"
+  },
+  {
+   "name": "アニメ東京ステーション（Tokyo Art Beat）",
+   "url": "https://www.tokyoartbeat.com/events/-/Maimai-Shinko-and-the-Thousand-Year-Magic-Original-Art-Exhibition/anime-tokyo-station/2026-11-10"
   }
  ]
 }

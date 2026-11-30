@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-11-30",
- "notice": "本日11/30でggg「日本のアートディレクション展」とPARK GALLERY「naruhiko」展が閉幕。資生堂ギャラリーのトーク（12/18）と千葉県立美術館のゾーマトロープ教室（12/26）は12/1正午に申込開始。横須賀美術館のコサージュ教室（12/5）は締切が12/4 17:00に延長。ICC「わたしの身体はだれのもの？」は12/5開幕。",
+ "updatedAt": "2026-12-01",
+ "notice": "アーティゾン美術館に藤井光展、松濤美術館に「舟越直木」展（12/5開幕）を追加。アーティゾンの1/9講演会は本日12/1 11:00申込開始、資生堂ギャラリーの12/18トークは本日正午からPeatixで先着30名。原美術館ARCで12/12に奈良美智の講演会（事前予約制）。",
  "picks": [
-  {
-   "id": "ggg-417",
-   "why": "入場無料、本日11/30が最終日。この1年の日本の広告・ブックデザインの最前線を銀座で一望できる。"
-  },
   {
    "id": "icc-whose-body",
    "why": "12/5開幕。細胞培養・ケア・テクノロジーから身体の境界を問い直すICCの企画展。65歳以上・高校生以下は無料。"
   },
   {
-   "id": "shiseido-tamayama",
-   "why": "小村雪岱と玉山拓郎を並べる無料展。12/18の書籍刊行トークは12/1正午からPeatixで先着30名。"
+   "id": "artizon-fujii",
+   "why": "藤井光の映像インスタレーションと石橋財団の名品が対話。1/9の講演会は本日から申込受付。"
+  },
+  {
+   "id": "shoto-funakoshi",
+   "why": "12/5開幕。孤高の彫刻家・舟越直木の全貌を初めて紹介。白井晟一建築の館内ツアーも金曜夜に無料。"
   }
  ],
  "exhibitions": [
@@ -1110,7 +1110,7 @@
   },
   {
    "official": false,
-   "price": null,
+   "price": "一般2,200円／中高生1,400円／小学生900円",
    "booking": "全日日時指定制（e+）",
    "url": "https://www.toy-people.com/?p=113768",
    "id": "yugioh",
@@ -1218,53 +1218,6 @@
    ],
    "events": [],
    "eventsCheckedAt": "2026-11-21"
-  },
-  {
-   "official": true,
-   "price": "無料",
-   "booking": null,
-   "url": "https://www.dnpfcp.jp/CGI/gallery/schedule/detail.cgi?l=1&t=1&seq=00000862",
-   "v": "ギンザ・グラフィック・ギャラリー（ggg）",
-   "city": "中央区",
-   "pref": "東京",
-   "g": "des",
-   "id": "ggg-417",
-   "t": "第417回企画展 日本のアートディレクション展 2026",
-   "s": "2026-10-30",
-   "e": "2026-11-30",
-   "one": "広告・パッケージなど、この1年の日本のアートディレクションを一覧する。",
-   "events": [
-    {
-     "d": "2026-11-26",
-     "time": "19:10–20:40",
-     "kind": "トーク",
-     "title": "公開制作＆ミニトーク",
-     "who": "佐藤修悦、佐々木俊（司会：永井裕明）",
-     "place": "ggg 1F",
-     "booking": "満席のため締切",
-     "apply": "closed",
-     "price": "無料",
-     "url": "https://www.dnpfcp.jp/CGI/gallery/news/detail.cgi?seq=0001015&type=1&t=1"
-    },
-    {
-     "d": "2026-11-27",
-     "time": "18:00–20:00",
-     "kind": "ギャラリートーク",
-     "title": "ギャラリートーク",
-     "who": "江波戸李生、吉川和也、柴谷麻以 ほか（司会：菊地敦己、國井美果）",
-     "place": "DNP銀座ビル 3F",
-     "booking": "事前申込・先着70名（受付中）",
-     "apply": "required",
-     "price": "無料",
-     "url": "https://www.dnpfcp.jp/CGI/gallery/news/detail.cgi?seq=0001015&type=1&t=1"
-    }
-   ],
-   "eventsCheckedAt": "2026-11-22",
-   "scale": "gallery",
-   "geo": [
-    35.66968,
-    139.76256
-   ]
   },
   {
    "official": true,
@@ -1395,7 +1348,9 @@
    "geo": [
     35.66018,
     139.76382
-   ]
+   ],
+   "eventsCheckedAt": "2026-12-01",
+   "events": []
   },
   {
    "official": true,
@@ -1928,26 +1883,6 @@
      "price": "1,600円",
      "url": "https://www.city.itabashi.tokyo.jp/artmuseum/4000169/4002108.html"
     }
-   ]
-  },
-  {
-   "id": "park-naruhiko",
-   "t": "naruhiko「リラックス・オープン・エンジョイ」",
-   "v": "PARK GALLERY",
-   "city": "千代田区",
-   "pref": "東京",
-   "s": "2026-11-19",
-   "e": "2026-11-30",
-   "g": "ill",
-   "one": "大阪拠点のイラストレーターの個展。16:00〜20:00のみ開廊",
-   "url": "https://park-tokyo.com/post/827353853857021952/naruhiko",
-   "official": true,
-   "price": "無料",
-   "booking": null,
-   "scale": "gallery",
-   "geo": [
-    35.70155,
-    139.76955
    ]
   },
   {
@@ -3934,11 +3869,26 @@
    "e": "2027-01-11",
    "g": "con",
    "one": "ラウシェンバーグから室町の猿猴図まで、「月」を巡る5つの物語。",
-   "url": "https://www.museum.or.jp/event/126244",
-   "official": false,
+   "url": "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/",
+   "official": true,
    "price": "一般1,800円（前売1,500円）",
    "booking": null,
-   "scale": "museum"
+   "scale": "museum",
+   "eventsCheckedAt": "2026-12-01",
+   "events": [
+    {
+     "d": "2026-12-12",
+     "time": null,
+     "kind": "講演会",
+     "title": "Meet the Artist: 奈良美智",
+     "who": "奈良美智",
+     "place": "原美術館ARC カフェ ダール",
+     "booking": "事前予約制・定員60名（予定）",
+     "apply": "required",
+     "price": null,
+     "url": "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/"
+    }
+   ]
   },
   {
    "id": "ashikaga-funabiki",
@@ -3958,6 +3908,33 @@
    "geo": [
     36.3340535,
     139.4503402
+   ],
+   "eventsCheckedAt": "2026-12-01",
+   "events": [
+    {
+     "d": "2026-12-13",
+     "time": null,
+     "kind": "ギャラリートーク",
+     "title": "学芸員によるギャラリートーク",
+     "who": "担当学芸員",
+     "place": "美術館受付前集合",
+     "booking": "申込不要（高校生以上は当日観覧券が必要）",
+     "apply": "none",
+     "price": "無料（要観覧券）",
+     "url": "https://www.watv.ne.jp/ashi-bi/2026-Funabiki.html"
+    },
+    {
+     "d": "2026-12-26",
+     "time": null,
+     "kind": "ギャラリートーク",
+     "title": "学芸員によるギャラリートーク",
+     "who": "担当学芸員",
+     "place": "美術館受付前集合",
+     "booking": "申込不要（高校生以上は当日観覧券が必要）",
+     "apply": "none",
+     "price": "無料（要観覧券）",
+     "url": "https://www.watv.ne.jp/ashi-bi/2026-Funabiki.html"
+    }
    ]
   },
   {
@@ -4501,9 +4478,9 @@
    "e": "2026-12-13",
    "g": "jpn",
    "one": "改修後の再開館記念。重要文化財の十王図や甲冑など4件を約20年ぶりに同時公開。",
-   "url": "https://ch.kanagawa-museum.jp/exhibition/5337",
+   "url": "https://ch.kanagawa-museum.jp/exhibition/11382",
    "official": true,
-   "price": null,
+   "price": "一般850円",
    "booking": null,
    "scale": "museum",
    "geo": [
@@ -4711,14 +4688,135 @@
    "e": "2027-02-05",
    "g": "pop",
    "one": "片渕須直監督の劇場アニメの原画・資料を池袋の無料施設で紹介。",
-   "url": "https://www.tokyoartbeat.com/events/-/Maimai-Shinko-and-the-Thousand-Year-Magic-Original-Art-Exhibition/anime-tokyo-station/2026-11-10",
-   "official": false,
+   "url": "https://animetokyo.jp/archives/events/events93/",
+   "official": true,
    "price": "無料",
    "booking": null,
    "scale": "space",
    "geo": [
     35.7274407,
     139.7129744
+   ],
+   "eventsCheckedAt": "2026-12-01",
+   "events": []
+  },
+  {
+   "id": "artizon-fujii",
+   "t": "ジャム・セッション 石橋財団コレクション×藤井光 WHOSE LIGHT? —だれのひかりか",
+   "v": "アーティゾン美術館",
+   "city": "中央区",
+   "pref": "東京",
+   "s": "2026-10-24",
+   "e": "2027-01-31",
+   "g": "con",
+   "one": "藤井光が「洞窟の比喩」を起点に、光と真理を誰が照らすのかを問う映像インスタレーション展。",
+   "url": "https://www.artizon.museum/exhibition/detail/608",
+   "official": true,
+   "price": "一般1,200円（ウェブ予約）／1,500円（窓口）",
+   "booking": "ウェブ予約推奨（空きがあれば窓口購入可）",
+   "scale": "museum",
+   "geo": [
+    35.678749,
+    139.7721285
+   ],
+   "eventsCheckedAt": "2026-12-01",
+   "events": [
+    {
+     "d": "2027-01-09",
+     "time": "14:00–15:30",
+     "kind": "講演会",
+     "title": "第3回「『死者』の位相から、命を乞う―核・軍事主義と沖縄のキリスト教―」を中心に",
+     "who": "増渕あさ子（立命館大学准教授）、聞き手：藤井光",
+     "place": "3階 レクチャールーム",
+     "booking": "事前申込制（12/1 11:00受付開始）",
+     "apply": "required",
+     "price": null,
+     "url": "https://www.artizon.museum/exhibition/detail/608"
+    }
+   ]
+  },
+  {
+   "id": "shoto-funakoshi",
+   "t": "舟越直木 見えないものに形をあたえる",
+   "v": "渋谷区立松濤美術館",
+   "city": "渋谷区",
+   "pref": "東京",
+   "s": "2026-12-05",
+   "e": "2027-02-07",
+   "g": "con",
+   "one": "彫刻と絵画を行き来した舟越直木の初期作から最晩年までを初めて全貌紹介する。",
+   "url": "https://shoto-museum.jp/exhibitions/214naoki/",
+   "official": true,
+   "price": "一般1,000円",
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    35.6586851,
+    139.691792
+   ],
+   "eventsCheckedAt": "2026-12-01",
+   "events": [
+    {
+     "d": "2026-12-13",
+     "time": "14:00–14:40",
+     "kind": "ギャラリートーク",
+     "title": "学芸員によるギャラリートーク",
+     "who": "当館学芸員",
+     "place": null,
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-01-09",
+     "time": "14:00–14:40",
+     "kind": "ギャラリートーク",
+     "title": "学芸員によるギャラリートーク",
+     "who": "当館学芸員",
+     "place": null,
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-01-15",
+     "time": "14:00–14:40",
+     "kind": "ギャラリートーク",
+     "title": "学芸員によるギャラリートーク",
+     "who": "当館学芸員",
+     "place": null,
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-01-24",
+     "time": "16:00–17:00",
+     "kind": "トーク",
+     "title": "記念トークイベント「舟越直木という存在―人間を語る―」",
+     "who": "舟越苗子、末盛春彦ほか舟越家／聞き手：当館学芸員",
+     "place": "地下2階ホール",
+     "booking": "往復はがき・申込フォーム（定員70名、多数の場合抽選、1/5必着）",
+     "apply": "required",
+     "deadline": "2027-01-05",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-01-31",
+     "time": "15:00–16:00",
+     "kind": "講演会",
+     "title": "特別講座「舟越直木という現象」",
+     "who": "平泉千枝（当館学芸員）",
+     "place": "地下2階ホール",
+     "booking": "当日先着70名",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    }
    ]
   }
  ],
@@ -5190,6 +5288,14 @@
   {
    "name": "アニメ東京ステーション（Tokyo Art Beat）",
    "url": "https://www.tokyoartbeat.com/events/-/Maimai-Shinko-and-the-Thousand-Year-Magic-Original-Art-Exhibition/anime-tokyo-station/2026-11-10"
+  },
+  {
+   "name": "アーティゾン美術館",
+   "url": "https://www.artizon.museum/exhibition/"
+  },
+  {
+   "name": "渋谷区立松濤美術館",
+   "url": "https://shoto-museum.jp/"
   }
  ]
 }

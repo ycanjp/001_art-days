@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-01",
- "notice": "アーティゾン美術館に藤井光展、松濤美術館に「舟越直木」展（12/5開幕）を追加。アーティゾンの1/9講演会は本日12/1 11:00申込開始、資生堂ギャラリーの12/18トークは本日正午からPeatixで先着30名。原美術館ARCで12/12に奈良美智の講演会（事前予約制）。",
+ "updatedAt": "2026-12-02",
+ "notice": "12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。ティム・バートンのラビリンスは公式サイトで会期が2027/3/21までと確認。前橋国際芸術祭のワークショップ（12/5・6）は12/3締切、横須賀美術館のコサージュWSは12/4 17:00締切。",
  "picks": [
   {
    "id": "icc-whose-body",
-   "why": "12/5開幕。細胞培養・ケア・テクノロジーから身体の境界を問い直すICCの企画展。65歳以上・高校生以下は無料。"
+   "why": "12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
   },
   {
-   "id": "artizon-fujii",
-   "why": "藤井光の映像インスタレーションと石橋財団の名品が対話。1/9の講演会は本日から申込受付。"
+   "id": "nezu-horu-urushi",
+   "why": "12/5開幕。12/19の講演会「つくり手が語る、彫る漆の技と見どころ」はオンライン先着100名で募集中。"
   },
   {
-   "id": "shoto-funakoshi",
-   "why": "12/5開幕。孤高の彫刻家・舟越直木の全貌を初めて紹介。白井晟一建築の館内ツアーも金曜夜に無料。"
+   "id": "kanagawa-rekihaku-nyumon",
+   "why": "再開館記念、重文の甲冑や広重の東海道を一挙公開。12/13まで、12/12は学芸員の展示解説（申込不要）。"
   }
  ],
  "exhibitions": [
@@ -875,8 +875,8 @@
    "e": "2027-01-11",
    "g": "pop",
    "one": "『ハイキュー!!』の原画展。会期中無休。",
-   "url": "https://eplus.jp/haikyu-challengers-ex/",
-   "official": false,
+   "url": "https://haikyu-challengers-ex.com/",
+   "official": true,
    "price": "一般2,200円／高校生1,400円／小中学生900円",
    "booking": "日時指定制（イープラス販売、会場販売なし）",
    "scale": "space",
@@ -885,7 +885,7 @@
     139.72958
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-20"
+   "eventsCheckedAt": "2026-12-02"
   },
   {
    "id": "ikimono-sei",
@@ -1208,7 +1208,7 @@
    "city": "江東区",
    "pref": "東京",
    "s": "2026-11-25",
-   "e": "2027-02-21",
+   "e": "2027-03-21",
    "g": "oth",
    "one": "ティム・バートンの創作世界を体感する没入型展覧会。",
    "scale": "space",
@@ -1217,7 +1217,7 @@
     139.79278
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-21"
+   "eventsCheckedAt": "2026-12-02"
   },
   {
    "official": true,
@@ -1438,7 +1438,7 @@
     139.74374
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-20"
+   "eventsCheckedAt": "2026-12-02"
   },
   {
    "official": true,
@@ -1572,7 +1572,7 @@
     35.62068,
     139.74856
    ],
-   "eventsCheckedAt": "2026-11-20",
+   "eventsCheckedAt": "2026-12-02",
    "events": [
     {
      "d": "2026-10-18",
@@ -1607,7 +1607,7 @@
     35.62068,
     139.74856
    ],
-   "eventsCheckedAt": "2026-11-20",
+   "eventsCheckedAt": "2026-12-02",
    "events": [
     {
      "d": "2026-11-29",
@@ -2467,8 +2467,20 @@
    "g": "jpn",
    "one": "木版画の内間安瑆とコラージュの内間俊子、夫妻の創作を紹介。",
    "url": "https://pref.spec.ed.jp/momas/2026uchima",
-   "eventsCheckedAt": "2026-11-21",
+   "eventsCheckedAt": "2026-12-02",
    "events": [
+    {
+     "d": "2026-10-18",
+     "time": "15:00–16:00",
+     "kind": "ギャラリートーク",
+     "title": "担当学芸員によるギャラリートーク",
+     "who": "担当学芸員",
+     "place": "2階企画展示室",
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "企画展観覧料",
+     "url": "https://pref.spec.ed.jp/momas/2026uchima"
+    },
     {
      "d": "2026-11-01",
      "time": "15:00–15:30頃",
@@ -2985,7 +2997,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-21"
+   "eventsCheckedAt": "2026-12-02"
   },
   {
    "id": "mon-feelthesound",
@@ -3952,7 +3964,7 @@
    "price": "一般500円",
    "booking": null,
    "scale": "museum",
-   "eventsCheckedAt": "2026-11-20",
+   "eventsCheckedAt": "2026-12-02",
    "events": [
     {
      "d": "2026-10-17",
@@ -4486,7 +4498,70 @@
    "geo": [
     35.449124,
     139.6362285
-   ]
+   ],
+   "events": [
+    {
+     "d": "2026-10-31",
+     "time": "13:30–14:00",
+     "kind": "ギャラリートーク",
+     "title": "展示解説 特別展「入門！神奈川県立歴史博物館」",
+     "who": "当館学芸員",
+     "place": "特別展示室",
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（当日の特別展観覧券が必要）",
+     "url": "https://ch.kanagawa-museum.jp/event/11374"
+    },
+    {
+     "d": "2026-11-06",
+     "time": "13:30–14:00",
+     "kind": "ギャラリートーク",
+     "title": "展示解説 特別展「入門！神奈川県立歴史博物館」",
+     "who": "当館学芸員",
+     "place": "特別展示室",
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（当日の特別展観覧券が必要）",
+     "url": "https://ch.kanagawa-museum.jp/event/11374"
+    },
+    {
+     "d": "2026-11-14",
+     "time": "13:30–14:00",
+     "kind": "ギャラリートーク",
+     "title": "展示解説 特別展「入門！神奈川県立歴史博物館」",
+     "who": "当館学芸員",
+     "place": "特別展示室",
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（当日の特別展観覧券が必要）",
+     "url": "https://ch.kanagawa-museum.jp/event/11374"
+    },
+    {
+     "d": "2026-11-28",
+     "time": "13:30–14:00",
+     "kind": "ギャラリートーク",
+     "title": "展示解説 特別展「入門！神奈川県立歴史博物館」",
+     "who": "当館学芸員",
+     "place": "特別展示室",
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（当日の特別展観覧券が必要）",
+     "url": "https://ch.kanagawa-museum.jp/event/11374"
+    },
+    {
+     "d": "2026-12-12",
+     "time": "13:30–14:00",
+     "kind": "ギャラリートーク",
+     "title": "展示解説 特別展「入門！神奈川県立歴史博物館」",
+     "who": "当館学芸員",
+     "place": "特別展示室",
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（当日の特別展観覧券が必要）",
+     "url": "https://ch.kanagawa-museum.jp/event/11374"
+    }
+   ],
+   "eventsCheckedAt": "2026-12-02"
   },
   {
    "id": "moveum-monet",
@@ -5296,6 +5371,18 @@
   {
    "name": "渋谷区立松濤美術館",
    "url": "https://shoto-museum.jp/"
+  },
+  {
+   "name": "神奈川県立歴史博物館 入門!県博 展示解説",
+   "url": "https://ch.kanagawa-museum.jp/event/11374"
+  },
+  {
+   "name": "ハイキュー!!展 公式",
+   "url": "https://haikyu-challengers-ex.com/"
+  },
+  {
+   "name": "ティム・バートンのラビリンス 公式（会期）",
+   "url": "https://tokyo.timburtonexhibition.com/"
   }
  ]
 }

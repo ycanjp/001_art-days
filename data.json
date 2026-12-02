@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-02",
- "notice": "12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。ティム・バートンのラビリンスは公式サイトで会期が2027/3/21までと確認。前橋国際芸術祭のワークショップ（12/5・6）は12/3締切、横須賀美術館のコサージュWSは12/4 17:00締切。",
+ "updatedAt": "2026-12-03",
+ "notice": "12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。申込締切：前橋国際芸術祭ワークショップは本日12/3、横須賀美術館コサージュWSは12/4 17:00、TOKYO ATLAS 盛圭太WSは12/5 17:00。遊☆戯☆王原画展（12/12開幕）は当日券なし。",
  "picks": [
   {
    "id": "icc-whose-body",
    "why": "12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
   },
   {
-   "id": "nezu-horu-urushi",
-   "why": "12/5開幕。12/19の講演会「つくり手が語る、彫る漆の技と見どころ」はオンライン先着100名で募集中。"
+   "id": "ibk-nakanishi",
+   "why": "中西夏之の大規模展。12/12は山海塾・蟬丸の舞踏（要申込・無料）、12/20は光田ゆり氏の講演（申込不要）。"
   },
   {
-   "id": "kanagawa-rekihaku-nyumon",
-   "why": "再開館記念、重文の甲冑や広重の東海道を一挙公開。12/13まで、12/12は学芸員の展示解説（申込不要）。"
+   "id": "turner",
+   "why": "テートのターナー名品と現代美術の対話。12/12のオンライン講演会（無料・先着500名）は受付中。"
   }
  ],
  "exhibitions": [
@@ -95,7 +95,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-03",
    "scale": "museum",
    "geo": [
     35.71555,
@@ -322,7 +322,7 @@
    "price": "観覧無料（一部有料プログラムあり）",
    "booking": null,
    "scale": "space",
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-03",
    "events": [
     {
      "d": "2026-12-05",
@@ -1109,10 +1109,10 @@
    ]
   },
   {
-   "official": false,
+   "official": true,
    "price": "一般2,200円／中高生1,400円／小学生900円",
-   "booking": "全日日時指定制（e+）",
-   "url": "https://www.toy-people.com/?p=113768",
+   "booking": "全日日時指定制（イープラス、会場当日券なし）",
+   "url": "https://t-kazuki-ten.com/",
    "id": "yugioh",
    "t": "高橋和希原画展 YU-GI-OH! ART WORKS",
    "v": "CREATIVE MUSEUM TOKYO",
@@ -1126,7 +1126,9 @@
    "geo": [
     35.67817,
     139.77165
-   ]
+   ],
+   "events": [],
+   "eventsCheckedAt": "2026-12-03"
   },
   {
    "official": true,
@@ -1770,7 +1772,7 @@
     35.78423,
     139.64447
    ],
-   "eventsCheckedAt": "2026-11-26",
+   "eventsCheckedAt": "2026-12-03",
    "events": [
     {
      "d": "2026-11-21",
@@ -1975,7 +1977,7 @@
     35.68652,
     139.75891
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-03",
    "events": [
     {
      "d": "2026-11-14",
@@ -2006,8 +2008,8 @@
      "time": "13:30–15:00",
      "kind": "講演会",
      "title": "記念講演会「美いづるところ－皇居三の丸尚蔵館のあゆみと名品」",
-     "who": "田中純一朗（当館主任研究官）",
-     "place": "当館講堂",
+     "who": "田中純一朗（当館主任研究員）",
+     "place": "講堂",
      "booking": "事前予約制（講演会チケット・観覧込み、先着90名）",
      "apply": "required",
      "price": null,
@@ -2023,6 +2025,30 @@
      "booking": "事前予約制（先着90名）",
      "apply": "required",
      "price": null,
+     "url": "https://shozokan.nich.go.jp/feature/grand-opening/beauty/event.html"
+    },
+    {
+     "d": "2026-12-26",
+     "time": "10:00–16:00",
+     "kind": "ワークショップ",
+     "title": "ペーパークラフトでつくるボンボニエール",
+     "who": null,
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://shozokan.nich.go.jp/feature/grand-opening/beauty/event.html"
+    },
+    {
+     "d": "2027-01-05",
+     "time": "10:00–16:00",
+     "kind": "ワークショップ",
+     "title": "ペーパークラフトでつくるボンボニエール",
+     "who": null,
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
      "url": "https://shozokan.nich.go.jp/feature/grand-opening/beauty/event.html"
     },
     {
@@ -2840,7 +2866,7 @@
     35.68243,
     139.76649
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-03",
    "events": [
     {
      "d": "2026-11-21",
@@ -3022,7 +3048,7 @@
    "events": []
   },
   {
-   "price": null,
+   "price": "一般1,240円",
    "booking": null,
    "scale": "museum",
    "official": true,
@@ -3035,7 +3061,7 @@
    "e": "2027-01-17",
    "g": "con",
    "one": "ハイレッド・センターの一員でもあった画家・中西夏之の絵画と装置的作品。",
-   "url": "https://www.modernart.museum.ibk.ed.jp/",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517",
    "geo": [
     36.36786,
     140.46532
@@ -3059,12 +3085,36 @@
      "time": "14:00–15:30",
      "kind": "鑑賞講座",
      "title": "担当学芸員による鑑賞講座",
-     "who": null,
-     "place": null,
+     "who": "永松左知（本展担当学芸員）",
+     "place": "地階講堂",
      "booking": "申込不要",
      "price": "無料",
      "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=605",
      "apply": "none"
+    },
+    {
+     "d": "2026-12-12",
+     "time": "17:00–（約60分）",
+     "kind": "パフォーマンス",
+     "title": "舞踏パフォーマンス「時の彼方」",
+     "who": "蟬丸（山海塾 主宰）",
+     "place": "1階エントランスホール",
+     "booking": "事前申込制（Webフォーム、10/1受付開始。当日枠あり）",
+     "apply": "required",
+     "price": "無料",
+     "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=595"
+    },
+    {
+     "d": "2026-12-20",
+     "time": "14:00–15:30",
+     "kind": "講演会",
+     "title": "中西夏之 連環する絵 ――絵画のことを絵に描く",
+     "who": "光田ゆり（多摩美術大学大学院教授）",
+     "place": "地階講堂（定員250名）",
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=612"
     },
     {
      "d": "2027-01-09",
@@ -3079,7 +3129,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-03"
   },
   {
    "price": "一般900円",
@@ -3515,7 +3565,7 @@
      "url": "https://gmat.pref.gunma.jp/event/ev/20261111/"
     }
    ],
-   "eventsCheckedAt": "2026-11-21"
+   "eventsCheckedAt": "2026-12-03"
   },
   {
    "price": "一部有料（パスポート一般3,000円／学生2,000円）",
@@ -3585,7 +3635,8 @@
      "booking": "事前申込制（前日までに電話またはフォーム、各回約5名）",
      "apply": "required",
      "price": "無料",
-     "url": "https://artsmaebashi.jp/learning_post/2026-artdays/"
+     "url": "https://artsmaebashi.jp/learning_post/2026-artdays/",
+     "deadline": "2026-12-11"
     },
     {
      "d": "2026-12-26",
@@ -3600,7 +3651,7 @@
      "url": "https://artsmaebashi.jp/localart_post/2026-other-workshop-labo/"
     }
    ],
-   "eventsCheckedAt": "2026-11-24"
+   "eventsCheckedAt": "2026-12-03"
   },
   {
    "price": "一般500円",
@@ -3675,7 +3726,7 @@
      "deadline": "2026-12-18"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-03"
   },
   {
    "price": "一般300円",
@@ -3763,7 +3814,7 @@
     35.3439291,
     139.6286449
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-03",
    "events": [
     {
      "d": "2026-11-28",
@@ -5383,6 +5434,14 @@
   {
    "name": "ティム・バートンのラビリンス 公式（会期）",
    "url": "https://tokyo.timburtonexhibition.com/"
+  },
+  {
+   "name": "高橋和希原画展 公式",
+   "url": "https://t-kazuki-ten.com/"
+  },
+  {
+   "name": "茨城県近代美術館 中西夏之展",
+   "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517"
   }
  ]
 }

@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-03",
- "notice": "12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。申込締切：前橋国際芸術祭ワークショップは本日12/3、横須賀美術館コサージュWSは12/4 17:00、TOKYO ATLAS 盛圭太WSは12/5 17:00。遊☆戯☆王原画展（12/12開幕）は当日券なし。",
+ "updatedAt": "2026-12-04",
+ "notice": "12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。資生堂ギャラリー12/18トークと21_21「方丈記考」(12/12)は受付終了。申込締切：国立新美術館 鑑賞WSは12/9、西洋美術館ターナー講演(オンライン)は12/11 10:00、うらわ美術館「白鳥さんと過ごすアートの時間」は12/13。",
  "picks": [
   {
    "id": "icc-whose-body",
-   "why": "12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
+   "why": "明日12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
   },
   {
-   "id": "ibk-nakanishi",
-   "why": "中西夏之の大規模展。12/12は山海塾・蟬丸の舞踏（要申込・無料）、12/20は光田ゆり氏の講演（申込不要）。"
+   "id": "nezu-horu-urushi",
+   "why": "12/5開幕の彫漆の名品展。12/18・12/19のレクチャー・講演会はオンラインで受付中。"
   },
   {
-   "id": "turner",
-   "why": "テートのターナー名品と現代美術の対話。12/12のオンライン講演会（無料・先着500名）は受付中。"
+   "id": "daitokuji",
+   "why": "今週末12/6で閉幕。大徳寺の禅の名宝がまとまって見られる最後の週末。"
   }
  ],
  "exhibitions": [
@@ -190,7 +190,7 @@
      "opens": "2027-01-07"
     }
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-04",
    "scale": "museum",
    "geo": [
     35.71711,
@@ -508,7 +508,7 @@
    "one": "ディレクターは建築家・塚本由晴。小さな建築を考える。",
    "url": "https://www.museum.or.jp/schedule/2026/area_tokyo23west",
    "official": false,
-   "price": null,
+   "price": "一般1,700円",
    "booking": null,
    "events": [
     {
@@ -536,6 +536,18 @@
      "apply": "required"
     },
     {
+     "d": "2026-12-12",
+     "time": "14:00–15:30",
+     "kind": "トーク",
+     "title": "トーク「方丈記考」",
+     "who": "山口晃",
+     "place": "21_21 DESIGN SIGHT ギャラリー1＆2",
+     "booking": "事前申込・抽選（11/24–29受付、受付終了）",
+     "apply": "closed",
+     "price": "無料（要入場料）",
+     "url": "https://www.2121designsight.jp/program/hojoki/events/261212.html"
+    },
+    {
      "d": "2026-12-26",
      "time": "14:00–17:00",
      "kind": "演奏会・体験会",
@@ -548,7 +560,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-04",
    "scale": "museum",
    "geo": [
     35.66741,
@@ -574,7 +586,7 @@
     35.63684,
     139.71928
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-04",
    "events": [
     {
      "d": "2026-10-22",
@@ -1224,7 +1236,7 @@
   {
    "official": true,
    "price": "無料",
-   "booking": null,
+   "booking": "不要",
    "url": "https://www.dnpfcp.jp/CGI/gallery/schedule/detail.cgi?l=1&t=1&seq=00000863",
    "v": "ギンザ・グラフィック・ギャラリー（ggg）",
    "city": "中央区",
@@ -1240,8 +1252,21 @@
     35.66968,
     139.76256
    ],
-   "events": [],
-   "eventsCheckedAt": "2026-11-22"
+   "events": [
+    {
+     "d": "2026-12-09",
+     "time": "16:30–19:00",
+     "kind": "オープニングレセプション",
+     "title": "オープニングレセプション「ボローニャのふたりとともに、GINZAの夜を」",
+     "who": "フランチェスカ・ゲルマンディ、ジャンルイジ・トッカフォンド",
+     "place": "DNP銀座ビル3F",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.dnpfcp.jp/CGI/gallery/news/detail.cgi?seq=0001021&type=1&t=1"
+    }
+   ],
+   "eventsCheckedAt": "2026-12-04"
   },
   {
    "official": false,
@@ -1546,8 +1571,8 @@
      "title": "書籍刊行トークイベント",
      "who": "玉山拓郎、金秋雨、林頌介、大町晃平（モデレーター：井上岳）",
      "place": "資生堂ギャラリー",
-     "booking": "Peatixで事前申込（12/1 12:00受付開始・先着30名）",
-     "apply": "required",
+     "booking": "定員に達したため受付終了",
+     "apply": "closed",
      "opens": "2026-12-01",
      "price": "無料",
      "url": "https://gallery.shiseido.com/jp/exhibition/event/"
@@ -1751,7 +1776,7 @@
      "url": "https://play2020.jp/article/kogumachan-greeting/"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-04"
   },
   {
    "id": "itabashi-corraini",
@@ -2641,9 +2666,21 @@
      "apply": "required",
      "price": "200円",
      "url": "https://www.city.kawagoe.saitama.jp/artmuseum/a-event/1022447/1022449.html"
+    },
+    {
+     "d": "2026-12-09",
+     "time": "11:00–11:30",
+     "kind": "ギャラリートーク",
+     "title": "学芸員による展示解説",
+     "who": "担当学芸員",
+     "place": null,
+     "booking": "事前申込不要",
+     "apply": "none",
+     "price": null,
+     "url": "https://www.city.kawagoe.saitama.jp/artmuseum/a-event/1022447/1022453.html"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-04"
   },
   {
    "price": "一般1,000円",
@@ -2728,7 +2765,7 @@
      "deadline": "2026-12-13"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-04"
   },
   {
    "price": "一般1,400円（12/2以降はエントリー・パス2,000円）",
@@ -3232,7 +3269,7 @@
     36.56744,
     139.86607
    ],
-   "eventsCheckedAt": "2026-11-22",
+   "eventsCheckedAt": "2026-12-04",
    "events": [
     {
      "d": "2026-10-24",
@@ -3793,7 +3830,7 @@
      "url": "https://www.city.takasaki.gunma.jp/site/art-museum/93842.html"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-04"
   },
   {
    "id": "kanazawa-tannei",

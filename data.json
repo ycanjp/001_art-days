@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-04",
- "notice": "12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。資生堂ギャラリー12/18トークと21_21「方丈記考」(12/12)は受付終了。申込締切：国立新美術館 鑑賞WSは12/9、西洋美術館ターナー講演(オンライン)は12/11 10:00、うらわ美術館「白鳥さんと過ごすアートの時間」は12/13。",
+ "updatedAt": "2026-12-05",
+ "notice": "明日12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。申込締切：国立新美術館 鑑賞WSは12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展 1/16講座は12/15、森美術館12/21トークは12/17。",
  "picks": [
   {
-   "id": "icc-whose-body",
-   "why": "明日12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
-  },
-  {
-   "id": "nezu-horu-urushi",
-   "why": "12/5開幕の彫漆の名品展。12/18・12/19のレクチャー・講演会はオンラインで受付中。"
-  },
-  {
    "id": "daitokuji",
-   "why": "今週末12/6で閉幕。大徳寺の禅の名宝がまとまって見られる最後の週末。"
+   "why": "明日12/6で閉幕。大徳寺の禅の名宝がまとまって見られる最後の週末。"
+  },
+  {
+   "id": "shoto-funakoshi",
+   "why": "今日12/5開幕。見えないものに形を与えようとした彫刻家・舟越直木の回顧展。"
+  },
+  {
+   "id": "icc-whose-body",
+   "why": "今日12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
   }
  ],
  "exhibitions": [
@@ -95,7 +95,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-12-03",
+   "eventsCheckedAt": "2026-12-05",
    "scale": "museum",
    "geo": [
     35.71555,
@@ -251,8 +251,8 @@
    "e": "2027-01-10",
    "g": "wst",
    "one": "米シンシナティ美術館のコレクション展。",
-   "url": "https://www.museum.or.jp/special/pickup-exhibition-2026fall",
-   "official": false,
+   "url": "https://www.cincinnati-art2026.jp/",
+   "official": true,
    "price": "一般2,400円",
    "booking": "日時指定予約不要",
    "scale": "museum",
@@ -260,8 +260,45 @@
     35.71285,
     139.77477
    ],
-   "eventsCheckedAt": "2026-11-23",
-   "events": []
+   "eventsCheckedAt": "2026-12-05",
+   "events": [
+    {
+     "d": "2026-10-24",
+     "time": "11:30–12:30",
+     "kind": "講演会",
+     "title": "『シンシナティ美術館展』監修・千足伸行 対談型講演会",
+     "who": "千足伸行（本展監修者）",
+     "place": "東京都美術館 講堂",
+     "booking": "事前予約制（ART PASS・定員180名）受付終了",
+     "apply": "closed",
+     "price": "無料",
+     "url": "https://www.cincinnati-art2026.jp/event.html"
+    },
+    {
+     "d": "2026-11-20",
+     "time": "18:00–20:00",
+     "kind": "ギャラリートーク",
+     "title": "プレミアム夜間開館（スペシャルギャラリートーク付き）",
+     "who": "アートテラー・とに〜、岡里崇（上野の森美術館学芸員）",
+     "place": "上野の森美術館",
+     "booking": "事前予約制（ART PASS・限定50名）定員に達し受付終了",
+     "apply": "closed",
+     "price": "4,000円",
+     "url": "https://www.cincinnati-art2026.jp/event.html"
+    },
+    {
+     "d": "2027-01-01",
+     "time": null,
+     "kind": "ファミリー",
+     "title": "お正月は「子どもデー」（1/1–1/3、中学生以下に限定ステッカー配布）",
+     "who": null,
+     "place": "上野の森美術館",
+     "booking": null,
+     "apply": null,
+     "price": "要本展チケット",
+     "url": "https://www.cincinnati-art2026.jp/event.html"
+    }
+   ]
   },
   {
    "id": "fontanesi",
@@ -282,8 +319,21 @@
     35.67857,
     139.76339
    ],
-   "eventsCheckedAt": "2026-11-23",
-   "events": []
+   "eventsCheckedAt": "2026-12-05",
+   "events": [
+    {
+     "d": "2026-12-28",
+     "time": "10:00–18:00",
+     "kind": "鑑賞イベント",
+     "title": "「フォンタネージ」展のトークフリーデー（会話しながら鑑賞できる日）",
+     "who": null,
+     "place": "三菱一号館美術館",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://mimt.jp/event/20079/"
+    }
+   ]
   },
   {
    "id": "tada",
@@ -418,7 +468,7 @@
     35.64154,
     139.7134
    ],
-   "eventsCheckedAt": "2026-11-23",
+   "eventsCheckedAt": "2026-12-05",
    "events": [
     {
      "d": "2026-10-03",
@@ -478,6 +528,18 @@
      "who": "小笠原新也",
      "place": "2階ロビー",
      "booking": "事前申込不要（当日13:30開場、定員50名）",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://topmuseum.jp/workshop/13375/"
+    },
+    {
+     "d": "2026-12-12",
+     "time": "14:00–15:00",
+     "kind": "トーク",
+     "title": "インクルーシブプログラム「手話を交えたQ＆Aショー」",
+     "who": "小笠原新也、伊藤貴弘（担当学芸員）",
+     "place": "2階ロビー",
+     "booking": "事前申込不要（定員50名）",
      "apply": "none",
      "price": "無料",
      "url": "https://topmuseum.jp/workshop/13375/"
@@ -692,7 +754,7 @@
     35.60122,
     140.10115
    ],
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-05",
    "events": [
     {
      "time": "13:00–",
@@ -778,7 +840,7 @@
     139.77315
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-23"
+   "eventsCheckedAt": "2026-12-05"
   },
   {
    "id": "mariko-mori",
@@ -823,7 +885,7 @@
      "deadline": "2026-12-20"
     }
    ],
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-05",
    "geo": [
     35.66043,
     139.72926
@@ -875,7 +937,7 @@
      "url": "https://www.nact.jp/event/2027/006648.html"
     }
    ],
-   "eventsCheckedAt": "2026-11-23"
+   "eventsCheckedAt": "2026-12-05"
   },
   {
    "id": "haikyu",
@@ -1487,7 +1549,7 @@
     139.77169
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-05"
   },
   {
    "official": true,
@@ -1522,7 +1584,7 @@
      "url": "https://kotaronukaga.com/news/15271/"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-05"
   },
   {
    "id": "a4-shen",
@@ -1979,9 +2041,22 @@
      "deadline": "2026-11-20",
      "price": "1,000円",
      "url": "https://okyo2026-27.jp/events.html"
+    },
+    {
+     "d": "2027-01-16",
+     "time": null,
+     "kind": "講演会",
+     "title": "関連講座「「空」を描く―応挙の筆の世界―」",
+     "who": "山岨眞應（大乗寺 副住職）",
+     "place": "大ホール",
+     "booking": "要事前申込・抽選（オンラインまたは往復はがき、12/15締切、定員350名）",
+     "apply": "required",
+     "deadline": "2026-12-15",
+     "price": "1,000円",
+     "url": "https://okyo2026-27.jp/events.html"
     }
    ],
-   "eventsCheckedAt": "2026-11-23"
+   "eventsCheckedAt": "2026-12-05"
   },
   {
    "id": "sannomaru-shitaku",
@@ -2786,7 +2861,7 @@
     35.79769,
     139.50787
    ],
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-05",
    "events": [
     {
      "time": "14:00–15:30",
@@ -4265,7 +4340,7 @@
     35.6622429,
     139.7172555
    ],
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-05",
    "events": [
     {
      "d": "2026-12-18",
@@ -4882,7 +4957,7 @@
     35.678749,
     139.7721285
    ],
-   "eventsCheckedAt": "2026-12-01",
+   "eventsCheckedAt": "2026-12-05",
    "events": [
     {
      "d": "2027-01-09",
@@ -5479,6 +5554,14 @@
   {
    "name": "茨城県近代美術館 中西夏之展",
    "url": "https://www.modernart.museum.ibk.ed.jp/viewer/info.html?id=517"
+  },
+  {
+   "name": "シンシナティ美術館展 公式",
+   "url": "https://www.cincinnati-art2026.jp/event.html"
+  },
+  {
+   "name": "円山応挙展 関連イベント",
+   "url": "https://okyo2026-27.jp/events.html"
   }
  ]
 }

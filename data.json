@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-05",
- "notice": "明日12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」などが閉幕。申込締切：国立新美術館 鑑賞WSは12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展 1/16講座は12/15、森美術館12/21トークは12/17。",
+ "updatedAt": "2026-12-06",
+ "notice": "本日12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」、伊藤誠展（車屋美術館）、萬田康文写真展が閉幕。申込締切：国立新美術館 鑑賞WSは12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。",
  "picks": [
   {
    "id": "daitokuji",
-   "why": "明日12/6で閉幕。大徳寺の禅の名宝がまとまって見られる最後の週末。"
+   "why": "本日12/6が最終日。大徳寺の禅の名宝をまとめて見られるのは今日まで。"
   },
   {
-   "id": "shoto-funakoshi",
-   "why": "今日12/5開幕。見えないものに形を与えようとした彫刻家・舟越直木の回顧展。"
+   "id": "tada",
+   "why": "本日12/6が最終日。光とアクリルで空間をゆらす多田美波の大回顧展。"
   },
   {
-   "id": "icc-whose-body",
-   "why": "今日12/5開幕。細胞培養やケアのテクノロジーから「身体はだれのものか」を問うICCの企画展。"
+   "id": "ichihara-kawaguchi",
+   "why": "会期残り2週間。湖畔の館で河口龍夫の「関係」の思考をたどる。12/13・19に親子向けツアー＆WSあり。"
   }
  ],
  "exhibitions": [
@@ -1046,7 +1046,7 @@
     35.64154,
     139.7134
    ],
-   "eventsCheckedAt": "2026-11-28",
+   "eventsCheckedAt": "2026-12-06",
    "events": [
     {
      "d": "2026-11-13",
@@ -1416,7 +1416,7 @@
     35.67978,
     139.80879
    ],
-   "eventsCheckedAt": "2026-11-28",
+   "eventsCheckedAt": "2026-12-06",
    "events": []
   },
   {
@@ -1731,8 +1731,21 @@
     35.7149,
     139.76348
    ],
-   "eventsCheckedAt": "2026-11-24",
-   "events": []
+   "eventsCheckedAt": "2026-12-06",
+   "events": [
+    {
+     "d": "2026-12-06",
+     "time": "14:00",
+     "kind": "ギャラリートーク",
+     "title": "石原豪人展 会場解説",
+     "who": "担当学芸員、石原慎之介、河崎実（映画監督）",
+     "place": "展示会場",
+     "booking": "申込不要（要入館料）",
+     "apply": "none",
+     "price": "入館料のみ",
+     "url": "https://www.yayoi-yumeji-museum.jp/event/event.html"
+    }
+   ]
   },
   {
    "id": "play-kikuchi",
@@ -2281,7 +2294,7 @@
      "url": "https://www.polamuseum.or.jp/event/26111401/"
     }
    ],
-   "eventsCheckedAt": "2026-11-24"
+   "eventsCheckedAt": "2026-12-06"
   },
   {
    "price": "一般1,200円",
@@ -2376,7 +2389,7 @@
      "url": "https://www.moma.pref.kanagawa.jp/exhibition/2026-matsumoto-yoko/"
     }
    ],
-   "eventsCheckedAt": "2026-11-24"
+   "eventsCheckedAt": "2026-12-06"
   },
   {
    "price": "一般250円",
@@ -2574,9 +2587,45 @@
      "apply": "required",
      "price": "1,000円（別途入館料）",
      "url": "https://lsm-ichihara.jp/event/tatsuokawaguchi/"
+    },
+    {
+     "d": "2026-12-06",
+     "time": "10:00–11:00",
+     "kind": "ワークショップ",
+     "title": "作品をみて、つくって楽しもう！ギャラリーツアー＆ワークショップ",
+     "who": "美術館スタッフ・サポーター",
+     "place": "情報ラウンジ集合",
+     "booking": "事前申込制（申込フォーム・各回10名）",
+     "apply": "required",
+     "price": "500円（別途入館料）",
+     "url": "https://lsm-ichihara.jp/event/tatsuokawaguchi_event_2/"
+    },
+    {
+     "d": "2026-12-13",
+     "time": "10:00–11:00",
+     "kind": "ワークショップ",
+     "title": "作品をみて、つくって楽しもう！ギャラリーツアー＆ワークショップ",
+     "who": "美術館スタッフ・サポーター",
+     "place": "情報ラウンジ集合",
+     "booking": "事前申込制（申込フォーム・各回10名）",
+     "apply": "required",
+     "price": "500円（別途入館料）",
+     "url": "https://lsm-ichihara.jp/event/tatsuokawaguchi_event_2/"
+    },
+    {
+     "d": "2026-12-19",
+     "time": "10:00–11:00",
+     "kind": "ワークショップ",
+     "title": "作品をみて、つくって楽しもう！ギャラリーツアー＆ワークショップ",
+     "who": "美術館スタッフ・サポーター",
+     "place": "情報ラウンジ集合",
+     "booking": "事前申込制（申込フォーム・各回10名）",
+     "apply": "required",
+     "price": "500円（別途入館料）",
+     "url": "https://lsm-ichihara.jp/event/tatsuokawaguchi_event_2/"
     }
    ],
-   "eventsCheckedAt": "2026-11-25"
+   "eventsCheckedAt": "2026-12-06"
   },
   {
    "price": "一般1,400円",
@@ -2930,7 +2979,7 @@
     35.60896,
     140.12464
    ],
-   "eventsCheckedAt": "2026-11-24",
+   "eventsCheckedAt": "2026-12-06",
    "events": [
     {
      "d": "2026-11-01",
@@ -2956,6 +3005,18 @@
      "deadline": "2026-11-28",
      "price": "無料",
      "url": "https://www.ccma-net.jp/learn/events/lab/20261129howmanygrams/"
+    },
+    {
+     "d": "2026-12-20",
+     "time": "14:00–15:30",
+     "kind": "アーティストトーク",
+     "title": "千葉市美術館で、落語と1トンの話",
+     "who": "タムラサトル、立川志のぽん（落語家）",
+     "place": "4階 子どもアトリエ",
+     "booking": "当日先着（20名程度）",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://www.ccma-net.jp/learn/events/lab/20261220-talkevent/"
     }
    ]
   },
@@ -3263,7 +3324,7 @@
     140.46531
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-24"
+   "eventsCheckedAt": "2026-12-06"
   },
   {
    "price": "一般950円",
@@ -3508,7 +3569,7 @@
     36.29879,
     139.07838
    ],
-   "eventsCheckedAt": "2026-11-24",
+   "eventsCheckedAt": "2026-12-06",
    "events": [
     {
      "d": "2026-12-12",
@@ -5562,6 +5623,18 @@
   {
    "name": "円山応挙展 関連イベント",
    "url": "https://okyo2026-27.jp/events.html"
+  },
+  {
+   "name": "市原湖畔美術館 河口龍夫展 イベント",
+   "url": "https://lsm-ichihara.jp/event/tatsuokawaguchi_event_2/"
+  },
+  {
+   "name": "千葉市美術館 つくりかけラボ22 トーク",
+   "url": "https://www.ccma-net.jp/learn/events/lab/20261220-talkevent/"
+  },
+  {
+   "name": "弥生美術館 イベント",
+   "url": "https://www.yayoi-yumeji-museum.jp/event/event.html"
   }
  ]
 }

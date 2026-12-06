@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-06",
- "notice": "本日12/6(日)で大徳寺展（東博）、多田美波展（MOT）、髙島野十郎展（宇都宮）、富野由悠季展（小田原）、岡田美術館「金銀雲母きら」、伊藤誠展（車屋美術館）、萬田康文写真展が閉幕。申込締切：国立新美術館 鑑賞WSは12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。",
+ "updatedAt": "2026-12-07",
+ "notice": "12/6で大徳寺展（東博）、多田美波展（MOT）など7展が閉幕。本日12/7はMAPPA EXPO最終日。申込締切：国立新美術館 鑑賞WSは12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。",
  "picks": [
   {
-   "id": "daitokuji",
-   "why": "本日12/6が最終日。大徳寺の禅の名宝をまとめて見られるのは今日まで。"
+   "id": "top-okada-yururi",
+   "why": "12/1開幕。無人島に残された最後の2頭まで、15年の記録をたどる静かな写真展。12/20に無料ギャラリートーク。"
   },
   {
-   "id": "tada",
-   "why": "本日12/6が最終日。光とアクリルで空間をゆらす多田美波の大回顧展。"
+   "id": "watarium-wangshu",
+   "why": "12/4開幕。プリツカー賞建築家の「庭」の思想を原寸モックアップと新作茶室で体感。"
   },
   {
-   "id": "ichihara-kawaguchi",
-   "why": "会期残り2週間。湖畔の館で河口龍夫の「関係」の思考をたどる。12/13・19に親子向けツアー＆WSあり。"
+   "id": "hiroshige",
+   "why": "会期残り2週間（12/20まで）。広重の“ベストアングル”を東博でまとめて見る好機。"
   }
  ],
  "exhibitions": [
@@ -198,28 +198,6 @@
    ]
   },
   {
-   "id": "daitokuji",
-   "t": "特別展「大徳寺 本朝無双之禅苑」",
-   "v": "東京国立博物館",
-   "city": "台東区",
-   "pref": "東京",
-   "s": "2026-10-14",
-   "e": "2026-12-06",
-   "g": "jpn",
-   "one": "京都・大徳寺の寺宝を紹介する特別展。",
-   "url": "https://daitokuji2026.exhn.jp/",
-   "official": true,
-   "price": "一般2,300円",
-   "booking": "不要（混雑時は入場待ちあり）",
-   "scale": "museum",
-   "events": [],
-   "eventsCheckedAt": "2026-11-26",
-   "geo": [
-    35.71904,
-    139.77597
-   ]
-  },
-  {
    "id": "hiroshige",
    "t": "歌川広重 江戸のベストアングル",
    "v": "東京国立博物館",
@@ -333,28 +311,6 @@
      "price": null,
      "url": "https://mimt.jp/event/20079/"
     }
-   ]
-  },
-  {
-   "id": "tada",
-   "t": "多田美波―光、凛と ゆれる",
-   "v": "東京都現代美術館",
-   "city": "江東区",
-   "pref": "東京",
-   "s": "2026-08-29",
-   "e": "2026-12-06",
-   "g": "con",
-   "one": "「光造形」の彫刻家、没後初の大規模回顧展。約70点。",
-   "url": "https://www.mot-art-museum.jp/images/pr_Tada-Minami_JP.pdf",
-   "official": true,
-   "price": "一般1,600円／大学生・65歳以上1,100円／中高生640円",
-   "booking": null,
-   "scale": "museum",
-   "events": [],
-   "eventsCheckedAt": "2026-11-21",
-   "geo": [
-    35.67978,
-    139.80879
    ]
   },
   {
@@ -982,28 +938,6 @@
    ],
    "events": [],
    "eventsCheckedAt": "2026-11-27"
-  },
-  {
-   "official": false,
-   "price": "大人2,000円（小田原市民1,500円）",
-   "booking": null,
-   "url": "https://www.kanagawa-kankou.or.jp/event/7831",
-   "id": "tomino",
-   "t": "富野由悠季の原点―小田原から宇宙へ―",
-   "v": "小田原城天守閣・小田原三の丸ホール",
-   "city": "小田原市",
-   "pref": "神奈川",
-   "s": "2026-11-06",
-   "e": "2026-12-06",
-   "g": "pop",
-   "one": "『機動戦士ガンダム』の富野監督の原点を故郷・小田原でたどる。天守閣では11/6から先行展示。",
-   "scale": "space",
-   "geo": [
-    35.25105,
-    139.15342
-   ],
-   "eventsCheckedAt": "2026-11-30",
-   "events": []
   },
   {
    "official": false,
@@ -3458,99 +3392,6 @@
    ]
   },
   {
-   "price": "一般1,200円",
-   "booking": null,
-   "scale": "museum",
-   "official": false,
-   "id": "umoa-takashima",
-   "t": "没後50年 髙島野十郎展",
-   "v": "宇都宮美術館",
-   "city": "宇都宮市",
-   "pref": "栃木",
-   "s": "2026-09-20",
-   "e": "2026-12-06",
-   "g": "jpn",
-   "one": "蝋燭や月を描き続けた孤高の洋画家・髙島野十郎の回顧展。栃木では約10年ぶり。",
-   "url": "https://www.tokyoartbeat.com/events/-/Takashima-Yajuro-50-Years-after-His-Passing/CD104022/2026-09-20",
-   "geo": [
-    36.60702,
-    139.87393
-   ],
-   "eventsCheckedAt": "2026-11-24",
-   "events": [
-    {
-     "d": "2026-11-14",
-     "time": "14:00",
-     "kind": "ギャラリートーク",
-     "title": "没後50年 髙島野十郎展 ギャラリートーク",
-     "who": null,
-     "place": "講義室",
-     "booking": "申込不要（観覧券を購入のうえ講義室へ）",
-     "apply": "none",
-     "price": "観覧券が必要",
-     "url": "https://u-moa.jp/"
-    },
-    {
-     "d": "2026-11-28",
-     "time": "14:00",
-     "kind": "ギャラリートーク",
-     "title": "没後50年 髙島野十郎展 ギャラリートーク",
-     "who": null,
-     "place": "講義室",
-     "booking": "申込不要（観覧券を購入のうえ講義室へ）",
-     "apply": "none",
-     "price": "観覧券が必要",
-     "url": "https://u-moa.jp/"
-    }
-   ]
-  },
-  {
-   "price": "一般500円",
-   "booking": null,
-   "scale": "museum",
-   "official": false,
-   "id": "kurumaya-ito",
-   "t": "伊藤誠 遅延幾何学―夢を見るための機械Ⅱ",
-   "v": "小山市立車屋美術館",
-   "city": "小山市",
-   "pref": "栃木",
-   "s": "2026-09-19",
-   "e": "2026-12-06",
-   "g": "con",
-   "one": "彫刻家・伊藤誠の初期から最新作まで50点あまり。「夢を見るための機械」を軸にした個展。",
-   "url": "https://artscape.jp/exhibitions/77065/",
-   "geo": [
-    36.26063,
-    139.76101
-   ],
-   "events": [
-    {
-     "d": "2026-11-28",
-     "time": null,
-     "kind": "ギャラリートーク",
-     "title": "伊藤誠と館長・生井亮司によるギャラリートーク",
-     "who": "伊藤誠、生井亮司",
-     "place": null,
-     "booking": null,
-     "price": "無料（要観覧券）",
-     "url": "https://artscape.jp/exhibitions/77065/"
-    },
-    {
-     "d": "2026-11-28",
-     "time": null,
-     "kind": "ワークショップ",
-     "title": "ワークショップ「上を向いて歩こう」",
-     "who": null,
-     "place": null,
-     "booking": "事前申込制・先着30名（申込フォームまたは電話）",
-     "price": "500円",
-     "url": "https://www.city.oyama.tochigi.jp/kurumayamuseum/exhibition/page011706.html",
-     "apply": "required"
-    }
-   ],
-   "eventsCheckedAt": "2026-11-22"
-  },
-  {
    "price": "一般1,200円／大高生600円／中学生以下無料",
    "booking": null,
    "scale": "museum",
@@ -4302,7 +4143,7 @@
    "booking": null,
    "scale": "gallery",
    "events": [],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-07"
   },
   {
    "id": "morino-yamamoto",
@@ -4358,6 +4199,118 @@
    "geo": [
     35.66643,
     139.73046
+   ],
+   "eventsCheckedAt": "2026-12-07",
+   "events": [
+    {
+     "d": "2026-12-15",
+     "time": "11:30／13:30／15:00",
+     "kind": "スライドトーク",
+     "title": "メンバーズ貸し切り特別内覧会 スライドレクチャー【抽選】",
+     "who": null,
+     "place": null,
+     "booking": "メンバーズクラブ限定・抽選（11/26締切）",
+     "apply": "closed",
+     "deadline": "2026-11-26",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/"
+    },
+    {
+     "d": "2026-12-19",
+     "time": "11:00／14:00（各約20分）",
+     "kind": "ギャラリートーク",
+     "title": "エデュケーターによる鑑賞ガイド",
+     "who": null,
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/"
+    },
+    {
+     "d": "2026-12-20",
+     "time": "11:00／14:00（各約40分）",
+     "kind": "スライドトーク",
+     "title": "学芸員による展示レクチャー",
+     "who": "担当学芸員",
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/course/c__00836/?LISTFLG=1"
+    },
+    {
+     "d": "2027-01-09",
+     "time": "11:00／14:00（各約20分）",
+     "kind": "ギャラリートーク",
+     "title": "エデュケーターによる鑑賞ガイド",
+     "who": null,
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/"
+    },
+    {
+     "d": "2027-01-10",
+     "time": "14:00–15:30",
+     "kind": "講演会",
+     "title": "講演会「造塔の功徳 ―滋賀県・西明寺三重塔と法華経変相図」",
+     "who": "山本聡美（早稲田大学文学学術院教授）",
+     "place": null,
+     "booking": "事前申込・オンライン販売のみ先着順（一般12/3 12:00販売開始、定員100名）",
+     "apply": "required",
+     "price": "800円（別途入館料）",
+     "url": "https://webapl.suntory.co.jp/sma/course/c__00835/?LISTFLG=1"
+    },
+    {
+     "d": "2027-01-17",
+     "time": "13:30–16:00",
+     "kind": "ワークショップ",
+     "title": "サン美美術部：みんなでみる！法華経の美術（中高生向け）",
+     "who": null,
+     "place": null,
+     "booking": "事前申込・先着順",
+     "apply": "required",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/"
+    },
+    {
+     "d": "2027-01-23",
+     "time": "11:00／14:00（各約20分）",
+     "kind": "ギャラリートーク",
+     "title": "エデュケーターによる鑑賞ガイド",
+     "who": null,
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/"
+    },
+    {
+     "d": "2027-01-24",
+     "time": "11:00／14:00（各約40分）",
+     "kind": "スライドトーク",
+     "title": "学芸員による展示レクチャー",
+     "who": "担当学芸員",
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/course/c__00836/?LISTFLG=1"
+    },
+    {
+     "d": "2027-02-06",
+     "time": "11:00／14:00（各約20分）",
+     "kind": "ギャラリートーク",
+     "title": "エデュケーターによる鑑賞ガイド",
+     "who": null,
+     "place": null,
+     "booking": "申込不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://webapl.suntory.co.jp/sma/"
+    }
    ]
   },
   {
@@ -4624,85 +4577,7 @@
      "url": "https://www.ukiyoe-ota-muse.jp/anatanoshiranai/"
     }
    ],
-   "eventsCheckedAt": "2026-11-25"
-  },
-  {
-   "id": "okada-kira",
-   "t": "金銀雲母きら ―かがやきの日本美術―",
-   "v": "岡田美術館",
-   "city": "箱根町",
-   "pref": "神奈川",
-   "s": "2026-06-14",
-   "e": "2026-12-06",
-   "g": "jpn",
-   "one": "金・銀・雲母がきらめく屏風や工芸など、輝きの日本美術を集める。",
-   "url": "https://www.okada-museum.com/exhibition/",
-   "official": true,
-   "price": "一般2,800円（入館料）",
-   "booking": null,
-   "scale": "museum",
-   "geo": [
-    35.23832,
-    139.0463
-   ],
-   "events": [
-    {
-     "d": "2026-10-10",
-     "time": "13:00–14:30",
-     "kind": "講演会",
-     "title": "特別展関連講座「雲母の美／池大雅の金の使用」",
-     "who": null,
-     "place": "5階ホール",
-     "booking": null,
-     "apply": null,
-     "price": null,
-     "url": "https://www.okada-museum.com/event/post-16.html"
-    },
-    {
-     "d": "2026-11-27",
-     "time": "11:00",
-     "kind": "ギャラリートーク",
-     "title": "学芸員によるギャラリートーク 特別展「金銀雲母きら」",
-     "who": "当館学芸員",
-     "place": "3階会場",
-     "booking": "申込不要",
-     "apply": "none",
-     "price": "無料（要入館料）",
-     "url": "https://www.okada-museum.com/event/post-14.html"
-    }
-   ],
-   "eventsCheckedAt": "2026-11-25"
-  },
-  {
-   "id": "iwao-manda",
-   "t": "萬田康文写真展「少しだけ前のこと」",
-   "v": "iwao gallery",
-   "city": "台東区",
-   "pref": "東京",
-   "s": "2026-11-19",
-   "e": "2026-12-06",
-   "g": "pho",
-   "one": "北海道・東川町へ移った写真家が雨や霧、雪の光と影を捉えたモノクローム作品。",
-   "url": "https://iwaogallery.jp/a_little_while_ago202611/",
-   "official": true,
-   "price": "無料",
-   "booking": null,
-   "scale": "gallery",
-   "eventsCheckedAt": "2026-11-25",
-   "events": [
-    {
-     "d": "2026-11-20",
-     "time": "19:00–20:00",
-     "kind": "ギャラリートーク",
-     "title": "ギャラリートーク 鈴木理策×萬田康文",
-     "who": "鈴木理策、萬田康文",
-     "place": null,
-     "booking": "要予約・満席（11/1）",
-     "apply": "closed",
-     "price": "無料",
-     "url": "https://iwaogallery.jp/gallerytalk20261120/"
-    }
-   ]
+   "eventsCheckedAt": "2026-12-07"
   },
   {
    "id": "kanagawa-rekihaku-nyumon",
@@ -5117,6 +4992,154 @@
      "url": "https://shoto-museum.jp/exhibitions/214naoki/"
     }
    ]
+  },
+  {
+   "id": "kasama-kamoi",
+   "t": "鴨居玲 ―カメラが捉えた画家の素顔―",
+   "v": "笠間日動美術館",
+   "city": "笠間市",
+   "pref": "茨城",
+   "s": "2026-10-03",
+   "e": "2026-12-20",
+   "g": "jpn",
+   "one": "「自画像の画家」鴨居玲の作品73点と未公開ポートレート写真75点",
+   "url": "https://www.nichido-museum.or.jp/event-2/",
+   "official": true,
+   "price": "大人1,300円",
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    36.38448,
+    140.25833
+   ],
+   "eventsCheckedAt": "2026-12-07",
+   "events": []
+  },
+  {
+   "id": "top-okada-yururi",
+   "t": "岡田敦｜幻の馬 Yururi Island 1950-2026",
+   "v": "東京都写真美術館",
+   "city": "目黒区",
+   "pref": "東京",
+   "s": "2026-12-01",
+   "e": "2027-01-17",
+   "g": "pho",
+   "one": "無人島ユルリ島の馬を15年撮り続けた集大成。最後の2頭の新作も初公開",
+   "url": "https://topmuseum.jp/exhibition/12698/",
+   "official": true,
+   "price": "一般1,200円",
+   "booking": "オンラインで日時指定チケット購入可",
+   "scale": "museum",
+   "geo": [
+    35.64154,
+    139.7134
+   ],
+   "eventsCheckedAt": "2026-12-07",
+   "events": [
+    {
+     "d": "2026-12-06",
+     "time": "15:00–17:00",
+     "kind": "トーク",
+     "title": "アーティスト・トーク（生演奏付き）",
+     "who": "岡田敦、サイトヲヒデユキ、平井真美子",
+     "place": "1階ホール",
+     "booking": "事前予約制（Peatix）・受付終了",
+     "apply": "closed",
+     "price": "2,200円（展覧会チケット別）",
+     "url": "https://topmuseum.jp/exhibition/12698/"
+    },
+    {
+     "d": "2026-12-20",
+     "time": "14:00–",
+     "kind": "ギャラリートーク",
+     "title": "ギャラリートーク",
+     "who": "福島晃（編集者）",
+     "place": "地下1階展示室",
+     "booking": "申込不要（当日有効の本展チケットが必要）",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://topmuseum.jp/exhibition/12698/"
+    }
+   ]
+  },
+  {
+   "id": "watarium-wangshu",
+   "t": "ワン・シュウ＋ルー・ウェンユー展 建築すなわち庭",
+   "v": "ワタリウム美術館",
+   "city": "渋谷区",
+   "pref": "東京",
+   "s": "2026-12-04",
+   "e": "2027-03-28",
+   "g": "des",
+   "one": "プリツカー賞建築家の日本初の本格展。原寸モックアップや新作茶室も",
+   "url": "http://www.watarium.co.jp/jp/exhibition/202612/",
+   "official": true,
+   "price": "大人1,500円",
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    35.67074,
+    139.71334
+   ],
+   "eventsCheckedAt": "2026-12-07",
+   "events": [
+    {
+     "d": "2026-12-05",
+     "time": null,
+     "kind": "シンポジウム",
+     "title": "シンポジウム「建築すなわち庭」",
+     "who": "ワン・シュウ、ルー・ウェンユー、妹島和世、隈研吾",
+     "place": null,
+     "booking": "事前予約制",
+     "apply": "required",
+     "price": "3,800円",
+     "url": "http://www.watarium.co.jp/jp/exhibition/202612/"
+    }
+   ]
+  },
+  {
+   "id": "yayoi-hatoyama-akita",
+   "t": "鳩山郁子×秋田和徳 夢みるコントルポワン ―漫画とグラフィックデザインの小宇宙―",
+   "v": "弥生美術館",
+   "city": "文京区",
+   "pref": "東京",
+   "s": "2026-12-26",
+   "e": "2027-03-28",
+   "g": "pop",
+   "one": "耽美な漫画家とBUCK-TICK等を手がけるデザイナー、活動40年の2人展",
+   "url": "https://www.yayoi-yumeji-museum.jp/yayoi/exhibition/next.html",
+   "official": true,
+   "price": "一般1,200円",
+   "booking": null,
+   "scale": "gallery",
+   "geo": [
+    35.7149,
+    139.76348
+   ],
+   "eventsCheckedAt": "2026-12-07",
+   "events": []
+  },
+  {
+   "id": "tnm-ff40",
+   "t": "ファイナルファンタジー40周年記念展「終わりなきファンタジーの世界」",
+   "v": "東京国立博物館 表慶館",
+   "city": "台東区",
+   "pref": "東京",
+   "s": "2027-01-08",
+   "e": "2027-04-04",
+   "g": "pop",
+   "one": "重文・表慶館でFF40年を回顧。東博所蔵文化財とのコラボも初実現",
+   "url": "https://www.tnm.jp/modules/r_event/index.php?controller=dtl&cid=5&id=11799",
+   "official": true,
+   "price": null,
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    35.71904,
+    139.77597
+   ],
+   "eventsCheckedAt": "2026-12-07",
+   "events": []
   }
  ],
  "sources": [
@@ -5635,6 +5658,14 @@
   {
    "name": "弥生美術館 イベント",
    "url": "https://www.yayoi-yumeji-museum.jp/event/event.html"
+  },
+  {
+   "name": "タイムアウト東京「東京、12月に行くべきアート展5選」",
+   "url": "https://www.timeout.jp/tokyo/ja/art/exhibition-in-tokyo-in-dec-2026"
+  },
+  {
+   "name": "インターネットミュージアム 地域別展覧会",
+   "url": "https://www.museum.or.jp/event"
   }
  ]
 }

@@ -1,14 +1,14 @@
 {
- "updatedAt": "2026-12-07",
- "notice": "12/6で大徳寺展（東博）、多田美波展（MOT）など7展が閉幕。本日12/7はMAPPA EXPO最終日。申込締切：国立新美術館 鑑賞WSは12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。",
+ "updatedAt": "2026-12-08",
+ "notice": "12/7でMAPPA EXPOが閉幕。申込締切：国立新美術館 鑑賞WSは明日12/9、金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演は12/11 10:00、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。横浜美術館コレクション展は12/10まで休室。",
  "picks": [
   {
-   "id": "top-okada-yururi",
-   "why": "12/1開幕。無人島に残された最後の2頭まで、15年の記録をたどる静かな写真展。12/20に無料ギャラリートーク。"
+   "id": "fuchu-postal",
+   "why": "12/12開幕。切手・郵便と美術の関わりを明治から戦後までたどる珍しい企画。12/13は無料のヴァイオリン演奏会も。"
   },
   {
-   "id": "watarium-wangshu",
-   "why": "12/4開幕。プリツカー賞建築家の「庭」の思想を原寸モックアップと新作茶室で体感。"
+   "id": "top-okada-yururi",
+   "why": "無人島に残された最後の2頭まで、15年の記録をたどる静かな写真展。12/20に無料ギャラリートーク。"
   },
   {
    "id": "hiroshige",
@@ -217,7 +217,7 @@
     139.77597
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-26"
+   "eventsCheckedAt": "2026-12-08"
   },
   {
    "id": "cincinnati",
@@ -670,28 +670,6 @@
    ]
   },
   {
-   "id": "mappa",
-   "t": "MAPPA EXPO 15th Anniversary",
-   "v": "YURAKUCHO MUSEUM",
-   "city": "千代田区",
-   "pref": "東京",
-   "s": "2026-09-16",
-   "e": "2026-12-07",
-   "g": "pop",
-   "one": "『チェンソーマン』『呪術廻戦』などMAPPA15年の集大成。",
-   "url": "https://www.timeout.jp/tokyo/ja/news/mappa-expo-15th-yurakucho-091626",
-   "official": false,
-   "price": "一般 前売2,000円／当日2,200円",
-   "booking": "日時指定制（ローソンチケット）",
-   "scale": "space",
-   "geo": [
-    35.67496,
-    139.7644
-   ],
-   "events": [],
-   "eventsCheckedAt": "2026-11-22"
-  },
-  {
    "id": "chiba-kun",
    "t": "大チーバくん展",
    "v": "千葉県立美術館",
@@ -1110,7 +1088,7 @@
      "apply": "none"
     }
    ],
-   "eventsCheckedAt": "2026-11-26",
+   "eventsCheckedAt": "2026-12-08",
    "geo": [
     35.4571,
     139.63053
@@ -1417,7 +1395,7 @@
     139.7705
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-26"
+   "eventsCheckedAt": "2026-12-08"
   },
   {
    "official": true,
@@ -1438,7 +1416,7 @@
     35.6603,
     139.73082
    ],
-   "eventsCheckedAt": "2026-11-27",
+   "eventsCheckedAt": "2026-12-08",
    "events": []
   },
   {
@@ -2169,7 +2147,7 @@
      "url": "https://www.tobikan.jp/exhibition/2026_archives.html#event"
     }
    ],
-   "eventsCheckedAt": "2026-11-24"
+   "eventsCheckedAt": "2026-12-08"
   },
   {
    "price": null,
@@ -4179,7 +4157,7 @@
      "url": "https://morino-bijutsukan.com"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-08"
   },
   {
    "id": "suntory-hokekyo",
@@ -4414,6 +4392,18 @@
    "scale": "gallery",
    "events": [
     {
+     "d": "2026-10-24",
+     "time": "17:00–19:00",
+     "kind": "レセプション",
+     "title": "オープニングレセプション",
+     "who": "鈴木ヒラク",
+     "place": "Yutaka Kikutake Gallery",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.yutakakikutakegallery.com/exhibitions/oceans%e2%80%95organs/"
+    },
+    {
      "d": "2026-11-26",
      "time": "18:30–20:00",
      "kind": "トーク",
@@ -4426,7 +4416,7 @@
      "url": "https://www.yutakakikutakegallery.com/exhibitions/oceans%e2%80%95organs/"
     }
    ],
-   "eventsCheckedAt": "2026-11-22"
+   "eventsCheckedAt": "2026-12-08"
   },
   {
    "id": "mon-plastikman",
@@ -5140,6 +5130,157 @@
    ],
    "eventsCheckedAt": "2026-12-07",
    "events": []
+  },
+  {
+   "id": "fuchu-postal",
+   "t": "郵便と/の美術",
+   "v": "府中市美術館",
+   "city": "府中市",
+   "pref": "東京",
+   "s": "2026-12-12",
+   "e": "2027-02-21",
+   "g": "jpn",
+   "one": "郵政博物館の特別協力で、明治の絵画から戦後美術まで郵便と美術の関わりをたどる。",
+   "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html",
+   "official": true,
+   "price": "一般800円",
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    35.67899,
+    139.49218
+   ],
+   "eventsCheckedAt": "2026-12-08",
+   "events": [
+    {
+     "d": "2026-12-12",
+     "time": null,
+     "kind": "イベント",
+     "title": "小型記念日付印押印サービス（12/13も実施）",
+     "who": null,
+     "place": "2階企画展ロビー",
+     "booking": "申込不要（観覧券・85円以上の切手が必要）",
+     "apply": "none",
+     "price": null,
+     "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/1212_PostalArt_event.html"
+    },
+    {
+     "d": "2026-12-13",
+     "time": "11:00／14:00",
+     "kind": "演奏会",
+     "title": "奥村愛 ヴァイオリン・コンサート",
+     "who": "奥村愛、前田尚徳、大谷俊哉マリウス、丸山泰生",
+     "place": "1階エントランスロビー",
+     "booking": "予約不要",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/1213_PostalArt_event.html"
+    },
+    {
+     "d": "2027-01-17",
+     "time": "14:00–",
+     "kind": "講演会",
+     "title": "特別講演会",
+     "who": "玉木明（日本郵便 切手デザイナー）",
+     "place": "1階市民ギャラリー",
+     "booking": "予約不要（先着100名）",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/0117_PostalArt_event.html"
+    },
+    {
+     "d": "2027-01-31",
+     "time": "14:00–",
+     "kind": "講演会",
+     "title": "講演会「郵便と/の美術を語る」",
+     "who": "田良島哲、倉地伸枝、大澤真理子",
+     "place": "1階講座室",
+     "booking": "予約不要（先着60名）",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/0113_PostalArt_event.html"
+    },
+    {
+     "d": "2027-02-06",
+     "time": "14:00–",
+     "kind": "講演会",
+     "title": "展覧会講座「郵便と/の美術」",
+     "who": "大澤真理子",
+     "place": "1階講座室",
+     "booking": "予約不要（先着60名）",
+     "apply": "none",
+     "price": "無料",
+     "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/0206_PostalArt_event.html"
+    },
+    {
+     "d": "2027-02-14",
+     "time": null,
+     "kind": "ワークショップ",
+     "title": "絵封筒をつくろう",
+     "who": "井村恵美（郵政博物館）",
+     "place": "1階創作室",
+     "booking": "事前申込制（1/25締切・小学3年生以上）",
+     "apply": "required",
+     "deadline": "2027-01-25",
+     "price": "有料",
+     "url": "https://www.city.fuchu.tokyo.jp/art/event_artstudio/events/tenrankai/tenrankai_2026/0214_PostalArt_event.html"
+    }
+   ]
+  },
+  {
+   "id": "koyanagi-suda",
+   "t": "須田悦弘",
+   "v": "ギャラリー小柳",
+   "city": "中央区",
+   "pref": "東京",
+   "s": "2026-11-04",
+   "e": "2027-01-16",
+   "g": "con",
+   "one": "木彫で草花を写し取る須田悦弘の、同ギャラリー6回目の個展。冬季休廊12/27〜1/7。",
+   "url": "https://gallerykoyanagi.com/exhibitions/sudayoshihiro/",
+   "official": true,
+   "price": null,
+   "booking": null,
+   "scale": "gallery",
+   "geo": [
+    35.67363,
+    139.7703
+   ],
+   "eventsCheckedAt": "2026-12-08",
+   "events": [
+    {
+     "d": "2026-11-28",
+     "time": "17:00–19:00",
+     "kind": "サイン会",
+     "title": "作品集『須田悦弘』出版記念レセプション＆ブックサイニング",
+     "who": "須田悦弘",
+     "place": "ギャラリー小柳",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://gallerykoyanagi.com/exhibitions/sudayoshihiro/"
+    }
+   ]
+  },
+  {
+   "id": "tochigi-sashiebon",
+   "t": "美を綴る 挿絵本の時代 言葉と美術で広がる小さな世界",
+   "v": "栃木県立美術館",
+   "city": "宇都宮市",
+   "pref": "栃木",
+   "s": "2027-01-23",
+   "e": "2027-03-22",
+   "g": "ill",
+   "one": "言葉と絵が響き合う挿絵本の世界を、小さな本の中の美術としてたどる企画展。",
+   "url": "https://www.art.pref.tochigi.lg.jp/schedule/index.html",
+   "official": true,
+   "price": "一般1,250円",
+   "booking": null,
+   "scale": "museum",
+   "geo": [
+    36.56744,
+    139.86607
+   ]
   }
  ],
  "sources": [
@@ -5666,6 +5807,18 @@
   {
    "name": "インターネットミュージアム 地域別展覧会",
    "url": "https://www.museum.or.jp/event"
+  },
+  {
+   "name": "府中市美術館 郵便と/の美術",
+   "url": "https://www.city.fuchu.tokyo.jp/art/tenrankai/kikakuten/2026_Postal-Art.html"
+  },
+  {
+   "name": "ギャラリー小柳 須田悦弘",
+   "url": "https://gallerykoyanagi.com/exhibitions/sudayoshihiro/"
+  },
+  {
+   "name": "美術手帖 12月に見たい展覧会",
+   "url": "https://bijutsutecho.com/magazine/news/exhibition/33393"
   }
  ]
 }

@@ -544,6 +544,14 @@
    "lic": "CC BY 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Kasama_Nichido_Museum_Main_Building.jpg",
    "name": "笠間日動美術館"
+  },
+  "府中市美術館": {
+   "m": "img/v/a322e5de89.jpg",
+   "s": "img/v/a322e5de89-s.jpg",
+   "by": "Fuchu",
+   "lic": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fuchu.no.mori.kouen_02.jpg",
+   "name": "府中市美術館"
   }
  },
  "none": {
@@ -575,6 +583,7 @@
   "THE MOVEUM YOKOHAMA by TOYOTA GROUP": "2026-11-25",
   "アニメ東京ステーション": "2026-11-30",
   "アーティゾン美術館": "2026-12-01",
-  "東京国立博物館 表慶館": "2026-12-07"
+  "東京国立博物館 表慶館": "2026-12-07",
+  "ギャラリー小柳": "2026-12-08"
  }
 }

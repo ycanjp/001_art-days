@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-09",
- "notice": "今週末12/13でルーヴル美術館展・きかんしゃトーマスの世界展・溝口健二展などが閉幕。12/12にサントリー美術館・三井記念美術館・太田記念美術館・府中市美術館の新展が開幕。申込締切：金沢文庫 月例講座(12/26分)は12/10必着、西洋美術館ターナー講演・アーツ前橋は12/11、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。",
+ "updatedAt": "2026-12-10",
+ "notice": "今週末12/12〜13でルーヴル美術館展・きかんしゃトーマスの世界展・溝口健二展などが閉幕。12/12にサントリー美術館・三井記念美術館・太田記念美術館・府中市美術館の新展が開幕。申込締切：金沢文庫 月例講座(12/26分)は本日12/10必着、西洋美術館ターナー講演は12/11 10時、アーツ前橋は12/11、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。根津美術館 12/19講演会は募集終了。",
  "picks": [
   {
    "id": "louvre",
-   "why": "12/13閉幕、残り5日。ルネサンスの名品をまとめて見られる最後の週末。"
+   "why": "12/13閉幕、残り4日。ルネサンスの名品をまとめて見られる最後の週末。"
   },
   {
    "id": "suntory-hokekyo",
    "why": "12/12開幕。法華経を題材にした絵画・工芸・経典を「つくる祈り」の視点でたどる。"
   },
   {
-   "id": "mitsui-sesshozu",
-   "why": "12/12開幕。応挙の国宝「雪松図屏風」を冬の時期に見る毎年恒例の展示。"
+   "id": "icc-winter",
+   "why": "12/15開幕。フリーア旧蔵の北斎肉筆画をデジタルで体験、12/19には記念講演（要申込）。"
   }
  ],
  "exhibitions": [
@@ -937,7 +937,7 @@
     139.72926
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-29"
+   "eventsCheckedAt": "2026-12-10"
   },
   {
    "official": true,
@@ -1119,7 +1119,7 @@
   {
    "official": true,
    "price": "一般2,200円（土日祝2,500円）",
-   "booking": null,
+   "booking": "オンライン購入制（日時指定なし・当日窓口販売なし）",
    "url": "https://www.tokyonode.jp/events/yoshirotten/index.html",
    "id": "yoshirotten",
    "t": "ヨシロットン展 彼方との交信/BEYOND EARTH",
@@ -1135,7 +1135,7 @@
     35.66754,
     139.74691
    ],
-   "eventsCheckedAt": "2026-11-29",
+   "eventsCheckedAt": "2026-12-10",
    "events": [
     {
      "d": "2026-11-15",
@@ -1284,8 +1284,21 @@
     35.68289,
     139.68689
    ],
-   "events": [],
-   "eventsCheckedAt": "2026-11-29"
+   "events": [
+    {
+     "d": "2026-12-19",
+     "time": "14:00–15:30",
+     "kind": "講演会",
+     "title": "開催記念講演「チャールズ・ラング・フリーアの葛飾北斎肉筆画コレクション ― 蒐集の背景と作品の魅力について ―」",
+     "who": "フランク・フェルテンズ（シアトル美術館）",
+     "place": "ICC ギャラリーD",
+     "booking": "事前申込制（定員200名、Webフォーム）",
+     "apply": "required",
+     "price": "無料（本展入場券が必要）",
+     "url": "https://www.ntt-east.co.jp/art/hokusai-freer/#events"
+    }
+   ],
+   "eventsCheckedAt": "2026-12-10"
   },
   {
    "id": "icc-whose-body",
@@ -1372,7 +1385,7 @@
     35.69442,
     139.73794
    ],
-   "eventsCheckedAt": "2026-11-28",
+   "eventsCheckedAt": "2026-12-10",
    "events": []
   },
   {
@@ -1528,8 +1541,8 @@
    "e": "2027-02-28",
    "g": "con",
    "one": "大正の美術家・小村雪岱に着想した玉山拓郎の新作インスタレーション",
-   "url": "https://www.tokyoartbeat.com/articles/-/0yen-museum-gallery-news-202610",
-   "official": false,
+   "url": "https://gallery.shiseido.com/jp/exhibition/",
+   "official": true,
    "price": "無料",
    "booking": null,
    "scale": "gallery",
@@ -1552,7 +1565,7 @@
      "url": "https://gallery.shiseido.com/jp/exhibition/event/"
     }
    ],
-   "eventsCheckedAt": "2026-11-29"
+   "eventsCheckedAt": "2026-12-10"
   },
   {
    "id": "what-utau",
@@ -2447,8 +2460,8 @@
    ]
   },
   {
-   "price": null,
-   "booking": null,
+   "price": "一般2,000円（WEBチケット1,800円）",
+   "booking": "不要（当日窓口で購入可）",
    "official": true,
    "scale": "museum",
    "id": "hakone-takahashi",
@@ -2465,7 +2478,7 @@
     35.24428,
     139.05208
    ],
-   "eventsCheckedAt": "2026-11-29",
+   "eventsCheckedAt": "2026-12-10",
    "events": []
   },
   {
@@ -4354,8 +4367,8 @@
      "title": "講演会「つくり手が語る、彫る漆の技と見どころ」",
      "who": "松本達弥（東京藝術大学 非常勤講師）",
      "place": "講堂",
-     "booking": "オンライン事前申込・先着100名（11/24 13:00受付開始）",
-     "apply": "required",
+     "booking": "募集終了",
+     "apply": "closed",
      "opens": "2026-11-24",
      "price": "無料（要入館料・日時指定予約）",
      "url": "https://www.nezu-muse.or.jp/jp/events/"
@@ -4428,7 +4441,7 @@
    "url": "https://montakanawa.jp/programs/plastikman",
    "price": "無料",
    "booking": null,
-   "eventsCheckedAt": "2026-11-29",
+   "eventsCheckedAt": "2026-12-10",
    "events": [
     {
      "d": "2026-11-23",
@@ -5829,6 +5842,10 @@
   {
    "name": "SKIPシティ 映像ミュージアム ワークショップ",
    "url": "https://www.skipcity.jp/vm/workshop/"
+  },
+  {
+   "name": "インターネットミュージアム 2027 北関東",
+   "url": "https://www.museum.or.jp/schedule/2027/area_kitakanto"
   }
  ]
 }

@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-10",
- "notice": "今週末12/12〜13でルーヴル美術館展・きかんしゃトーマスの世界展・溝口健二展などが閉幕。12/12にサントリー美術館・三井記念美術館・太田記念美術館・府中市美術館の新展が開幕。申込締切：金沢文庫 月例講座(12/26分)は本日12/10必着、西洋美術館ターナー講演は12/11 10時、アーツ前橋は12/11、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18。根津美術館 12/19講演会は募集終了。",
+ "updatedAt": "2026-12-11",
+ "notice": "今週末12/12〜13でルーヴル美術館展・きかんしゃトーマスの世界展・溝口健二展などが閉幕。12/12にサントリー美術館・三井記念美術館・太田記念美術館・府中市美術館・遊☆戯☆王原画展が開幕。THE MOVEUM YOKOHAMAは12/13休業。申込締切：アーツ前橋 12/12分は本日12/11、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18、金沢文庫 1月講座は12/24。",
  "picks": [
   {
    "id": "louvre",
-   "why": "12/13閉幕、残り4日。ルネサンスの名品をまとめて見られる最後の週末。"
+   "why": "12/13閉幕、残り3日。ルネサンスの名品をまとめて見られる最後の週末。"
   },
   {
    "id": "suntory-hokekyo",
-   "why": "12/12開幕。法華経を題材にした絵画・工芸・経典を「つくる祈り」の視点でたどる。"
+   "why": "明日12/12開幕。法華経を題材にした絵画・工芸・経典を「つくる祈り」の視点でたどる。"
   },
   {
-   "id": "icc-winter",
-   "why": "12/15開幕。フリーア旧蔵の北斎肉筆画をデジタルで体験、12/19には記念講演（要申込）。"
+   "id": "icc-whose-body",
+   "why": "細胞培養やケアから身体の境界を問う5作家展。15日からは同じICCで北斎のデジタル展も始まる。"
   }
  ],
  "exhibitions": [
@@ -864,8 +864,8 @@
      "title": "視覚障害者とつくる美術鑑賞ワークショップ",
      "who": "視覚障害者とつくる美術鑑賞ワークショップ",
      "place": "企画展示室2Eほか",
-     "booking": "事前申込制（申込フォーム、各回16名・抽選、12/9締切）",
-     "apply": "required",
+     "booking": "申込終了（12/9締切）",
+     "apply": "closed",
      "deadline": "2026-12-09",
      "price": "無料（要本展チケット）",
      "url": "https://www.nact.jp/event/2027/006648.html"
@@ -1310,7 +1310,7 @@
    "e": "2027-03-07",
    "g": "tec",
    "one": "細胞培養・ケア・身体とテクノロジーから身体の境界を問い直す5作家の企画展。",
-   "url": "https://www.ntticc.or.jp/ja/",
+   "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/",
    "official": true,
    "price": "一般800円、大学生600円（65歳以上・高校生以下無料）",
    "booking": "事前予約者優先",
@@ -1319,8 +1319,57 @@
     35.68289,
     139.68689
    ],
-   "events": [],
-   "eventsCheckedAt": "2026-11-30"
+   "events": [
+    {
+     "d": "2027-01-17",
+     "time": "13:30／15:30",
+     "kind": "ギャラリートーク",
+     "title": "ギャラリーツアー",
+     "who": null,
+     "place": "ICC",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/"
+    },
+    {
+     "d": "2027-01-31",
+     "time": "14:00",
+     "kind": "トーク",
+     "title": "トーク・イヴェント FAQ?（小宮りさ麻吏奈、谷川果菜絵）",
+     "who": "FAQ?（小宮りさ麻吏奈、谷川果菜絵）、ゲスト：シュー・リー・チェン",
+     "place": null,
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/"
+    },
+    {
+     "d": "2027-02-13",
+     "time": "13:30／15:30",
+     "kind": "ギャラリートーク",
+     "title": "ギャラリーツアー",
+     "who": null,
+     "place": "ICC",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/"
+    },
+    {
+     "d": "2027-02-28",
+     "time": "13:30／15:30",
+     "kind": "ギャラリートーク",
+     "title": "ギャラリーツアー",
+     "who": null,
+     "place": "ICC",
+     "booking": null,
+     "apply": null,
+     "price": null,
+     "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/"
+    }
+   ],
+   "eventsCheckedAt": "2026-12-11"
   },
   {
    "official": false,
@@ -1579,7 +1628,7 @@
    "one": "天王洲・寺田倉庫の現代美術と建築の美術館。建築表現の展示",
    "url": "https://what.warehouseofart.org/exhibitions/the_words_for_architecture",
    "official": true,
-   "price": null,
+   "price": "建築倉庫チケット 一般900円",
    "booking": null,
    "scale": "gallery",
    "geo": [
@@ -1924,8 +1973,8 @@
    "one": "『チ。』『ひゃくえむ。』の漫画家・魚豊のデビュー10周年展",
    "url": "https://uo10.jp/",
    "official": true,
-   "price": null,
-   "booking": null,
+   "price": "一般・大学生2,500円／高校生1,800円／小・中学生1,300円",
+   "booking": "日時指定制",
    "scale": "space",
    "geo": [
     35.67496,
@@ -2335,7 +2384,7 @@
     35.32751,
     139.55575
    ],
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-11",
    "events": [
     {
      "d": "2026-10-17",
@@ -2378,7 +2427,7 @@
    "g": "jpn",
    "one": "代表作や初出品を含む約70点で三岸節子の画業をたどる。",
    "url": "https://yokosuka-moa.jp/archive/exhibition/2026/20261114-1008.html",
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-11",
    "events": [
     {
      "d": "2026-11-14",
@@ -2399,10 +2448,10 @@
      "title": "日々の仕事としての絵画―三岸節子の芸術",
      "who": "展覧会監修者",
      "place": null,
-     "booking": "事前申込制（申込受付中・締切延長、新しい締切日は要確認）",
+     "booking": "募集終了",
      "price": null,
      "url": "https://yokosuka-moa.jp/archive/exhibition/2026/20261114-1008.html",
-     "apply": "required"
+     "apply": "closed"
     },
     {
      "d": "2026-11-22",
@@ -2411,10 +2460,10 @@
      "title": "学芸員クロストーク「三岸節子の魅力」",
      "who": null,
      "place": null,
-     "booking": "事前申込制（受付中・締切延長）",
+     "booking": "募集終了",
      "price": null,
      "url": "https://yokosuka-moa.jp/archive/exhibition/2026/20261114-1008.html",
-     "apply": "required"
+     "apply": "closed"
     },
     {
      "d": "2026-11-28",
@@ -2435,10 +2484,10 @@
      "title": "節子のふるさとの布でつくるコサージュ",
      "who": null,
      "place": null,
-     "booking": "事前申込制（締切延長・12/4 17:00まで先着）",
+     "booking": "募集終了",
      "price": null,
      "url": "https://yokosuka-moa.jp/archive/exhibition/2026/20261114-1008.html",
-     "apply": "required",
+     "apply": "closed",
      "deadline": "2026-12-04"
     },
     {
@@ -3942,7 +3991,7 @@
    "price": "一般1,800円（前売1,500円）",
    "booking": null,
    "scale": "museum",
-   "eventsCheckedAt": "2026-12-01",
+   "eventsCheckedAt": "2026-12-11",
    "events": [
     {
      "d": "2026-12-12",
@@ -3951,8 +4000,8 @@
      "title": "Meet the Artist: 奈良美智",
      "who": "奈良美智",
      "place": "原美術館ARC カフェ ダール",
-     "booking": "事前予約制・定員60名（予定）",
-     "apply": "required",
+     "booking": "募集終了",
+     "apply": "closed",
      "price": null,
      "url": "https://www.haramuseum.or.jp/jp/arc/exhibition/2275/"
     }
@@ -4324,7 +4373,7 @@
     139.77307
    ],
    "events": [],
-   "eventsCheckedAt": "2026-11-30"
+   "eventsCheckedAt": "2026-12-11"
   },
   {
    "id": "nezu-horu-urushi",
@@ -4476,7 +4525,7 @@
    "url": "https://montakanawa.jp/programs/dialogue",
    "price": "WORK 01 一般15,400円／WORK 02 一般4,800円",
    "booking": "要チケット（一般発売11/21 12:00〜、e+ほか）",
-   "eventsCheckedAt": "2026-11-30",
+   "eventsCheckedAt": "2026-12-11",
    "events": [],
    "v": "MoN Takanawa: The Museum of Narratives",
    "city": "港区",
@@ -4794,7 +4843,7 @@
      "url": "https://global.toyota/info/themoveum/events/immersive-monet/"
     }
    ],
-   "eventsCheckedAt": "2026-11-30"
+   "eventsCheckedAt": "2026-12-11"
   },
   {
    "id": "nfaj-mizoguchi",
@@ -4931,8 +4980,20 @@
     35.6586851,
     139.691792
    ],
-   "eventsCheckedAt": "2026-12-01",
+   "eventsCheckedAt": "2026-12-11",
    "events": [
+    {
+     "d": "2026-12-11",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
     {
      "d": "2026-12-13",
      "time": "14:00–14:40",
@@ -4941,6 +5002,42 @@
      "who": "当館学芸員",
      "place": null,
      "booking": "事前申込不要",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2026-12-18",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2026-12-25",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-01-08",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
      "apply": "none",
      "price": "無料（要入館料）",
      "url": "https://shoto-museum.jp/exhibitions/214naoki/"
@@ -4970,6 +5067,30 @@
      "url": "https://shoto-museum.jp/exhibitions/214naoki/"
     },
     {
+     "d": "2027-01-15",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-01-22",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
      "d": "2027-01-24",
      "time": "16:00–17:00",
      "kind": "トーク",
@@ -4983,6 +5104,18 @@
      "url": "https://shoto-museum.jp/exhibitions/214naoki/"
     },
     {
+     "d": "2027-01-29",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
      "d": "2027-01-31",
      "time": "15:00–16:00",
      "kind": "講演会",
@@ -4990,6 +5123,18 @@
      "who": "平泉千枝（当館学芸員）",
      "place": "地下2階ホール",
      "booking": "当日先着70名",
+     "apply": "none",
+     "price": "無料（要入館料）",
+     "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+    },
+    {
+     "d": "2027-02-05",
+     "time": "18:00–18:40",
+     "kind": "その他",
+     "title": "館内建築ツアー（白井晟一設計の美術館建築）",
+     "who": "美術館職員",
+     "place": null,
+     "booking": "事前申込不要（各回定員約20名）",
      "apply": "none",
      "price": "無料（要入館料）",
      "url": "https://shoto-museum.jp/exhibitions/214naoki/"
@@ -5135,7 +5280,7 @@
    "url": "https://www.tnm.jp/modules/r_event/index.php?controller=dtl&cid=5&id=11799",
    "official": true,
    "price": null,
-   "booking": null,
+   "booking": "日付指定（午前／午後）のチケット制（報道による）",
    "scale": "museum",
    "geo": [
     35.71904,
@@ -5846,6 +5991,22 @@
   {
    "name": "インターネットミュージアム 2027 北関東",
    "url": "https://www.museum.or.jp/schedule/2027/area_kitakanto"
+  },
+  {
+   "name": "ICC わたしの身体はだれのもの？",
+   "url": "https://www.ntticc.or.jp/ja/exhibitions/2026/who-decides-what-this-body-is/"
+  },
+  {
+   "name": "渋谷区立松濤美術館 舟越直木展",
+   "url": "https://shoto-museum.jp/exhibitions/214naoki/"
+  },
+  {
+   "name": "WHAT MUSEUM 謳う建築",
+   "url": "https://what.warehouseofart.org/exhibitions/the_words_for_architecture"
+  },
+  {
+   "name": "Tokyo Art Beat 冬休みに見たい展覧会",
+   "url": "https://www.tokyoartbeat.com/articles/-/recommended-exhibitions-winter-20262027-tokyo-202612"
   }
  ]
 }

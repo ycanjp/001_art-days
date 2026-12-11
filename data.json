@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-11",
- "notice": "今週末12/12〜13でルーヴル美術館展・きかんしゃトーマスの世界展・溝口健二展などが閉幕。12/12にサントリー美術館・三井記念美術館・太田記念美術館・府中市美術館・遊☆戯☆王原画展が開幕。THE MOVEUM YOKOHAMAは12/13休業。申込締切：アーツ前橋 12/12分は本日12/11、うらわ美術館は12/13、江戸博 応挙展講座は12/15、森美術館トークは12/17、太田市美術館・図書館は12/18、金沢文庫 1月講座は12/24。",
+ "updatedAt": "2026-12-12",
+ "notice": "本日12/12でタカ・イシイ（スターリング・ルビー）・KOSAKU KANECHIKA（舘鼻則孝）・Yutaka Kikutake（鈴木ヒラク）が終了、明日12/13でルーヴル美術館展・きかんしゃトーマスの世界展・溝口健二展・川越 杉浦非水展・館林 テキスタイル展などが閉幕。三井記念美術館・太田記念美術館・府中市美術館・遊☆戯☆王原画展は本日開幕。申込締切：うらわ美術館 12/13、江戸博 応挙展講座 12/15、森美術館トーク 12/17、太田市美術館・図書館 12/18。",
  "picks": [
   {
+   "id": "mitsui-sesshozu",
+   "why": "本日開幕。円山応挙の国宝「雪松図屛風」を冬の季節に合わせて見られる恒例の展示。"
+  },
+  {
    "id": "louvre",
-   "why": "12/13閉幕、残り3日。ルネサンスの名品をまとめて見られる最後の週末。"
+   "why": "明日12/13閉幕。ルネサンスの名品をまとめて見られる最後の週末。"
   },
   {
-   "id": "suntory-hokekyo",
-   "why": "明日12/12開幕。法華経を題材にした絵画・工芸・経典を「つくる祈り」の視点でたどる。"
-  },
-  {
-   "id": "icc-whose-body",
-   "why": "細胞培養やケアから身体の境界を問う5作家展。15日からは同じICCで北斎のデジタル展も始まる。"
+   "id": "icc-winter",
+   "why": "12/15開幕。フリーア美術館所蔵の北斎肉筆画をデジタルで再構成。19日には記念講演も。"
   }
  ],
  "exhibitions": [
@@ -61,10 +61,10 @@
      "title": "J. M. W. ターナー――風景の「崇高」を求めて",
      "who": "荒川裕子",
      "place": "オンライン",
-     "booking": "事前申込・先着500名（11/26 12:00受付開始・前日10:00締切）",
+     "booking": "受付終了（12/11締切）",
      "price": "無料",
      "url": "https://www.nmwa.go.jp/jp/experience-learn/detail/event_158.html",
-     "apply": "required",
+     "apply": "closed",
      "opens": "2026-11-26",
      "deadline": "2026-12-11"
     },
@@ -819,7 +819,7 @@
      "deadline": "2026-12-20"
     }
    ],
-   "eventsCheckedAt": "2026-12-05",
+   "eventsCheckedAt": "2026-12-12",
    "geo": [
     35.66043,
     139.72926
@@ -1205,7 +1205,7 @@
     139.79278
    ],
    "events": [],
-   "eventsCheckedAt": "2026-12-02"
+   "eventsCheckedAt": "2026-12-12"
   },
   {
    "official": true,
@@ -1412,7 +1412,7 @@
     35.66018,
     139.76382
    ],
-   "eventsCheckedAt": "2026-12-01",
+   "eventsCheckedAt": "2026-12-12",
    "events": []
   },
   {
@@ -2043,7 +2043,7 @@
      "url": "https://okyo2026-27.jp/events.html"
     }
    ],
-   "eventsCheckedAt": "2026-12-05"
+   "eventsCheckedAt": "2026-12-12"
   },
   {
    "id": "sannomaru-shitaku",
@@ -2212,8 +2212,8 @@
    "eventsCheckedAt": "2026-12-08"
   },
   {
-   "price": null,
-   "booking": null,
+   "price": "大人2,200円／大学・高校生1,700円／中学生以下無料",
+   "booking": "日時指定予約不要（15名以上の団体は要予約）",
    "official": true,
    "scale": "museum",
    "id": "pola-monet",
@@ -2268,7 +2268,7 @@
      "url": "https://www.polamuseum.or.jp/event/26111401/"
     }
    ],
-   "eventsCheckedAt": "2026-12-06"
+   "eventsCheckedAt": "2026-12-12"
   },
   {
    "price": "一般1,200円",
@@ -2616,7 +2616,7 @@
    "g": "jpn",
    "one": "木版画の内間安瑆とコラージュの内間俊子、夫妻の創作を紹介。",
    "url": "https://pref.spec.ed.jp/momas/2026uchima",
-   "eventsCheckedAt": "2026-12-02",
+   "eventsCheckedAt": "2026-12-12",
    "events": [
     {
      "d": "2026-10-18",
@@ -2863,7 +2863,7 @@
      "deadline": "2026-12-13"
     }
    ],
-   "eventsCheckedAt": "2026-12-04"
+   "eventsCheckedAt": "2026-12-12"
   },
   {
    "price": "一般1,400円（12/2以降はエントリー・パス2,000円）",
@@ -3686,8 +3686,8 @@
      "title": "おしゃべりアートデイズ",
      "who": "アーツナビゲーター",
      "place": "アーツ前橋 1階総合受付前",
-     "booking": "事前申込制（前日までに電話またはフォーム、各回約5名）",
-     "apply": "required",
+     "booking": "受付終了（12/11締切）",
+     "apply": "closed",
      "price": "無料",
      "url": "https://artsmaebashi.jp/learning_post/2026-artdays/",
      "deadline": "2026-12-11"
@@ -3780,7 +3780,7 @@
      "deadline": "2026-12-18"
     }
    ],
-   "eventsCheckedAt": "2026-12-03"
+   "eventsCheckedAt": "2026-12-12"
   },
   {
    "price": "一般300円",
@@ -3942,8 +3942,8 @@
      "title": "月例講座「長老湛睿の寺院経営戦略」",
      "who": "三輪眞嗣（県立金沢文庫学芸員）",
      "place": "金沢文庫 地下1階大会議室",
-     "booking": "事前申込制（12/10必着、定員70名）",
-     "apply": "required",
+     "booking": "受付終了（12/10締切）",
+     "apply": "closed",
      "price": "無料（当日の観覧券が必要）",
      "url": "https://www.pref.kanagawa.jp/docs/u6p/evt/e5360725.html",
      "deadline": "2026-12-10"
@@ -4026,7 +4026,7 @@
     36.3340535,
     139.4503402
    ],
-   "eventsCheckedAt": "2026-12-01",
+   "eventsCheckedAt": "2026-12-12",
    "events": [
     {
      "d": "2026-12-13",
@@ -4394,7 +4394,7 @@
     35.6622429,
     139.7172555
    ],
-   "eventsCheckedAt": "2026-12-05",
+   "eventsCheckedAt": "2026-12-12",
    "events": [
     {
      "d": "2026-12-18",
@@ -4570,7 +4570,7 @@
      "url": "https://www.momat.go.jp/events/20261107"
     }
    ],
-   "eventsCheckedAt": "2026-11-30"
+   "eventsCheckedAt": "2026-12-12"
   },
   {
    "id": "ota-shiranai",
@@ -4923,7 +4923,7 @@
     35.7274407,
     139.7129744
    ],
-   "eventsCheckedAt": "2026-12-01",
+   "eventsCheckedAt": "2026-12-12",
    "events": []
   },
   {
@@ -6007,6 +6007,14 @@
   {
    "name": "Tokyo Art Beat 冬休みに見たい展覧会",
    "url": "https://www.tokyoartbeat.com/articles/-/recommended-exhibitions-winter-20262027-tokyo-202612"
+  },
+  {
+   "name": "足利市立美術館 8人の写真家たち 公式",
+   "url": "https://www.watv.ne.jp/ashi-bi/2026-Funabiki.html"
+  },
+  {
+   "name": "Tokyo Art Beat 0円アート散歩 2026年12月",
+   "url": "https://www.tokyoartbeat.com/articles/-/0yen-museum-gallery-news-202612"
   }
  ]
 }
